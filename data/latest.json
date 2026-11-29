@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-11-28T19:07:51+00:00",
+ "generated_utc": "2026-11-29T00:01:06+00:00",
  "window": {
   "from": "2026-11-14",
-  "to": "2026-11-28",
-  "requested_from": "2026-11-21",
+  "to": "2026-11-29",
+  "requested_from": "2026-11-22",
   "note": "from = earliest snapshot actually compared (weekly boards' latest file on or before the requested start)"
  },
  "recording_since": "2026-08-08",
