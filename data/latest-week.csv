@@ -1,10 +1,17 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,36368,appear,BAYLOR SCOTT & WHITE HOSPITAL - CHAMPIONS CIRCLE,FORT WORTH,,2026-11-23,issued=2026-11-23,,,other
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,36369,appear,BAYLOR SCOTT & WHITE HOSPITAL - WILLOW PARK,WILLOW PARK,,2026-11-23,issued=2026-11-23,,,other
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,26325,name_change,COLLIN COUNTY PUBLIC HEALTH,MCKINNEY,,2009-01-29,COLLIN COUNTY HEALTH CARE SERVICES -> COLLIN COUNTY PUBLIC HEALTH,,,other
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,33433,status_change,ALLCARE PLUS PHARMACY LLC,NORTHBOROUGH,,2020-10-05,Delinquent -> Active,,Y,other
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,35447,status_change,TIB PHARMACY INC,NEWARK,,2024-08-08,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-11-23,2026-11-29,35457,status_change,GO MD PHARMACY LLC,MEMPHIS,,2024-08-16,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,31753,disappear,MERCY AMBULATORY SURGERY CENTER OF DALLAS,DALLAS,Active,2017-12-12,last_status=Active,36370,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,35824,disappear,TOTAL POINT EMERGENCY CENTER - CYPRESS,CYPRESS,Active,2025-08-05,last_status=Active,36373,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,35825,disappear,TOTAL POINT EMERGENCY CENTER - CONROE,CONROE,Active,2025-08-05,last_status=Active,36375,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36370,appear,HOPE AMBULATORY SURGERY CENTER LLC,DALLAS,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36371,appear,CYPRESS ENDOSCOPY CENTER LLC,HOUSTON,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36372,appear,THERAGENIX PHARMACY,MAYNARD,,2026-11-29,issued=2026-11-29,,Y,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36373,appear,TOTAL POINT EMERGENCY CENTER CYPRESS,CYPRESS,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36374,appear,UNIVERSITY CIRCLE SURGICAL CENTER LLC,KATY,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,36375,appear,TOTAL POINT EMERGENCY CENTER CONROE,CONROE,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,26325,name_change,COLLIN COUNTY PUBLIC HEALTH,MCKINNEY,,2009-01-29,COLLIN COUNTY HEALTH CARE SERVICES -> COLLIN COUNTY PUBLIC HEALTH,,,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,33433,status_change,ALLCARE PLUS PHARMACY LLC,NORTHBOROUGH,,2020-10-05,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,35447,status_change,TIB PHARMACY INC,NEWARK,,2024-08-08,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-11-24,2026-12-01,35457,status_change,GO MD PHARMACY LLC,MEMPHIS,,2024-08-16,Delinquent -> Expired Pharm,,Y,other
 OH,pharm-oh,2026-11-21,2026-11-28,022520400,disappear,FOSTER J. BOYD REGIONAL CANCER CENTER,WILMINGTON,Active,2015-05-26,last_status=Active,,,other
 OH,pharm-oh,2026-11-21,2026-11-28,0230000035,disappear,"Diabetic Supplies, Inc",Canfield,Active,2026-04-06,last_status=Active,,,other
 OH,pharm-oh,2026-11-21,2026-11-28,0232000540,disappear,OhioHealth,Worthington,Active,2025-05-12,last_status=Active,,,other
