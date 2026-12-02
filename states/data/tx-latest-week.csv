@@ -15,28 +15,18 @@ TX,tx-pharmacy-sites,2026-11-25,2026-12-02,36378,appear,NEIGHBORS EMERGENCY CENT
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,36379,appear,GIFTHEALTH PHARMACY AZ,MESA,,2026-11-30,issued=2026-11-30,,Y,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,36380,appear,NEW VITALIS PHARMACY,LOUISVILLE,,2026-11-30,issued=2026-11-30,,Y,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,17425,status_change,DANA'S PHARMACY,SPUR,,1996-11-21,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,19860,status_change,SOUTHERN INFUSION THERAPY,HOUSTON,,1999-11-29,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,23803,status_change,BAYLOR AMBULATORY ENDOSCOPY CENTER,PLANO,,2004-11-04,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,26267,status_change,HEALTHWAREHOUSE.COM,FLORENCE,,2008-11-26,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,28342,status_change,SONTERRA PROCEDURE CENTER,SAN ANTONIO,,2012-11-15,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,28349,status_change,MARY P. LUCIO HEALTH CENTER,BROWNSVILLE,,2012-11-21,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,28350,status_change,HARLINGEN PUBLIC HEALTH CENTER,HARLINGEN,,2012-11-21,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,29629,status_change,EAGLE PHARMACY,HOUSTON,,2014-11-06,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,31089,status_change,AAA RX PHARMACY,KATY,,2016-11-04,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,31091,status_change,CROSSROAD PHARMACY,ST PAUL,,2016-11-04,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,32339,status_change,HMU PHARMACY LLC,HOUSTON,,2018-11-07,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,32341,status_change,JRX PHARMACY,FRISCO,,2018-11-08,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,33497,status_change,ISORX SAN ANGELO,SAN ANGELO,,2020-11-02,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,33519,status_change,PCHS PHARMACY,PRESIDIO,,2020-11-13,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,34513,status_change,SWYFT SCRIPTS - DFW,HURST,,2022-11-01,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,34516,status_change,LIBERTY RX PHARMACY LLC,STAFFORD,,2022-11-08,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,34519,status_change,JAYS APOTHECARY PHARMACY,MISSOURI CITY,,2022-11-14,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35447,status_change,TIB PHARMACY INC,NEWARK,,2024-08-08,Delinquent -> Expired Pharm,,Y,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35457,status_change,GO MD PHARMACY LLC,MEMPHIS,,2024-08-16,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35525,status_change,SAN ANTONIO GASTROENTEROLOGY ENDOSCOPY CENTER- MEDICAL CENTER,SAN ANTONIO,,2024-11-01,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35541,status_change,KROGER HEALTH CONNECT UA,COLUMBUS,,2024-11-25,Active -> Delinquent,,Y,chain
 TX,tx-pharmacy-sites,2026-11-25,2026-12-02,35545,status_change,FUZERX HAYWARD,HAYWARD,,2024-11-26,Active -> Delinquent,,Y,other

@@ -244,12 +244,10 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-02,10666,status_change,WALGREENS #07251,
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,17425,status_change,DANA'S PHARMACY,SPUR,,1996-11-21,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,19541,status_change,SURGERY SPECIALTY HOSPITALS OF AMERICA SOUTHEAST HOUSTON,PASADENA,,1999-04-23,Active -> Revocation,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,19860,status_change,SOUTHERN INFUSION THERAPY,HOUSTON,,1999-11-29,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,20458,status_change,"MEDICAL PLAZA PHARMACY, INC",CORPUS CHRISTI,,2000-07-07,Delinquent -> Expired Pharm,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,20495,status_change,MEMORIAL HERMANN HEALTH CTRS FOR SCHOOLS - BURBANK CLINIC,HOUSTON,,2000-07-27,Delinquent -> Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,21301,status_change,WALGREENS #06857,HOUSTON,,2001-10-10,Probation -> Active,,,chain
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,22199,status_change,ACCESS HEALTH BROOKSHIRE CENTER,BROOKSHIRE,,2002-07-18,Delinquent -> Active,,,chain
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,23803,status_change,BAYLOR AMBULATORY ENDOSCOPY CENTER,PLANO,,2004-11-04,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,24121,name_change,TEXAS ONCOLOGY PHARMACY PLANO CC,PLANO,,2005-05-13,TEXAS ONCOLOGY PHARMACY PLANO WEST -> TEXAS ONCOLOGY PHARMACY PLANO CC,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,24344,status_change,CVS/CAREMARK OR CF #11506,WILKES-BARRE,,2005-10-07,Probation -> Active,,Y,chain
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,24691,status_change,CVS/PHARMACY #3292,WYLIE,,2006-01-24,Probation -> Active,,,chain
@@ -264,9 +262,6 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-02,27251,status_change,"SOUTH TEXAS AMBU
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28141,status_change,CHEBYCARE PHARMACY LLC,GARLAND,,2012-07-19,Delinquent -> Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28216,status_change,CVS/PHARMACY #10140,THE WOODLANDS,,2012-08-29,Active -> Probation,,,chain
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28342,status_change,SONTERRA PROCEDURE CENTER,SAN ANTONIO,,2012-11-15,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28349,status_change,MARY P. LUCIO HEALTH CENTER,BROWNSVILLE,,2012-11-21,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28350,status_change,HARLINGEN PUBLIC HEALTH CENTER,HARLINGEN,,2012-11-21,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,28460,status_change,E-MED PHARMACY LLC,CROSBY,,2013-02-22,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,29354,status_change,PARIS SURGERY CENTER LLC,PARIS,,2014-07-14,Delinquent -> Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,29629,status_change,EAGLE PHARMACY,HOUSTON,,2014-11-06,Active -> Delinquent,,,other
@@ -274,13 +269,10 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-02,30291,status_change,DRAGONFLY HEALTH 
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,30919,status_change,PHARMACY SPECIALTIES GROUP,FORT SMITH,,2016-07-14,Delinquent -> Expired Pharm,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,31079,name_change,FUZERX HOUSTON LLC,BELLAIRE,,2016-10-28,ALTO PHARMACY -> FUZERX HOUSTON LLC,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,31089,status_change,AAA RX PHARMACY,KATY,,2016-11-04,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,31091,status_change,CROSSROAD PHARMACY,ST PAUL,,2016-11-04,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,31679,name_change,HOUSTON METHODIST CYPRESS HOSPITAL - EMERGENCY CARE CENTER 290,CYPRESS,,2017-10-20,HOUSTON METHODIST EMERGENCY CARE CENTER IN CYPRESS -> HOUSTON METHODIST CYPRESS HOSPITAL - EMERGENCY CARE CENTER 290,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32081,status_change,RARX II LLC,NASHVILLE,,2018-05-25,Delinquent -> Expired Pharm,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32258,status_change,PHARMASCRIPT INC,CHICAGO,,2018-09-18,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32327,status_change,SKIP'S PHARMACY,DEERFIELD BCH,,2018-10-31,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32339,status_change,HMU PHARMACY LLC,HOUSTON,,2018-11-07,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32341,status_change,JRX PHARMACY,FRISCO,,2018-11-08,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32343,status_change,E-MED PHARMACY 2 LLC,HOUSTON,,2018-11-12,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32504,status_change,CHELSEA PHARMACY,PLANO,,2019-03-06,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,32680,status_change,AL SHIFFA PHARMACY,HOUSTON,,2019-05-28,Active -> Revocation,,,other
@@ -296,7 +288,6 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33338,name_change,FUZERX PLANO,PLANO,
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33448,name_change,FUZERX DALLAS,LEWISVILLE,,2020-10-12,ALTO PHARMACY -> FUZERX DALLAS,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33450,status_change,GENEFIC SPECIALTY RX,FLORENCE,,2020-10-14,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33497,status_change,ISORX SAN ANGELO,SAN ANGELO,,2020-11-02,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33519,status_change,PCHS PHARMACY,PRESIDIO,,2020-11-13,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33645,status_change,TEXAS PARTNERS CENTER,DENTON,,2021-02-04,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33691,status_change,HEALTH WISE AFFORDABLE PHARMACY,WHARTON,,2021-03-12,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,33804,status_change,FLASHFILL PHARMACY,HUMBLE,,2021-06-01,Active -> Revocation,,,other
@@ -329,7 +320,6 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35494,status_change,JASE PHARMACY,DRA
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35503,status_change,SPECIAL T RX,DALE,,2024-10-16,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35514,status_change,SANAVATE HOSPITAL,HOUSTON,,2024-10-22,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35525,status_change,SAN ANTONIO GASTROENTEROLOGY ENDOSCOPY CENTER- MEDICAL CENTER,SAN ANTONIO,,2024-11-01,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35541,status_change,KROGER HEALTH CONNECT UA,COLUMBUS,,2024-11-25,Active -> Delinquent,,Y,chain
 TX,tx-pharmacy-sites,2026-08-09,2026-12-02,35545,status_change,FUZERX HAYWARD,HAYWARD,,2024-11-26,Active -> Delinquent,,Y,other
