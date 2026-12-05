@@ -1,6 +1,37 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-FL,pharm-fl,2026-11-21,2026-11-28,PH36793,appear,ASCEND SPECIALTY RX LLC,HOMESTEAD,,,,,,other
-FL,pharm-fl,2026-11-21,2026-11-28,PH36794,appear,RUSH PHARMACY 07 LLC,SANFORD,,,,,,other
-FL,pharm-fl,2026-11-21,2026-11-28,PH36795,appear,"Top Choice Rx Tx, LLC",HOUSTON,,,,,,other
-FL,pharm-fl,2026-11-21,2026-11-28,PH36796,appear,ST. LUKE PHARMACY INC.,DALLAS,,,,,,other
-FL,pharm-fl,2026-11-21,2026-11-28,PH26499,status_change,"SNH SE TENANT TRS, INC.",PORT SAINT LUCIE,,,Closed -> Clear,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36797,appear,90 MILLAS FARMACIA INC,OLYMPIA HEIGHTS,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36798,appear,DirectScripts LLC,BOCA RATON,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36799,appear,"WAL-MART STORES EAST, LP",FORT MYERS,,,,,,chain
+FL,pharm-fl,2026-11-28,2026-12-05,PH36800,appear,"Stonegate Pharmacy, LP",AUSTIN,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36801,appear,"MAO Pharmacy, Inc.",RICHMOND,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36802,appear,Trusted care pharmacy inc,MARCO ISLAND,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36803,appear,"Beta Bionics, Inc.",MASON,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36804,appear,"Potter's House Apothecary, LLC",PEORIA,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36805,appear,NEXON PHARMACY LLC,LEESBURG,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36806,appear,"Weitzner M.D., Yonker, D.O., & Kaine M.D., PA",SARASOTA,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36807,appear,"Gulf Health Hospitals, Inc.",DAPHNE,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36808,appear,The Queen RX Inc.,ORANGE,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36809,appear,MARION COUMMUNITY HOSPITAL INC.,OCALA,,,,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH20721,status_change,"Holiday CVS, L.L.C.",MIAMI BEACH,,,Clear -> Closed,,,chain
+FL,pharm-fl,2026-11-28,2026-12-05,PH21145,status_change,HYGEIA HOLDINGS LLC,LARGO,,,Obligations -> Clear,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH21781,name_change,"PHYSICIANS OF WINTER HAVEN, LLC",WINTER HAVEN,,,"PHYSICIANS OF WINTER HAVEN -> PHYSICIANS OF WINTER HAVEN, LLC",,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH24825,status_change,LUCKY PHARMS INC,BELLE GLADE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH25425,status_change,TOWN AND COUNTRY PHARMACY,JACKSONVILLE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH27104,status_change,RX-MART PHARMACY LLC,SAINT AUGUSTINE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH28242,status_change,A AND B PHARMACEUTICAL SERVICES INC,BUNNELL,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH28499,status_change,"HOLIDAY CVS, LLC",SUNNY ISLES BEACH,,,Clear -> Closed,,,chain
+FL,pharm-fl,2026-11-28,2026-12-05,PH28513,status_change,"HOLIDAY CVS, LLC",MIAMI,,,Clear -> Closed,,,chain
+FL,pharm-fl,2026-11-28,2026-12-05,PH28614,status_change,"ADVANCED RX DERM, LLC",LONGWOOD,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH28655,status_change,TAMPA MINIMALLY INVASIVE SPINE SURGERY CENTER,TAMPA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH30060,name_change,JIGNESH L.L.C,PERRY,,,JIGNESH LLC -> JIGNESH L.L.C,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH31313,status_change,"Baptist Surgery and Endoscopy Centers, LLC",MIAMI BEACH,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH32392,name_change,W. ATLANTIC DISCOUNT PHARMACY LLC,DELRAY BEACH,,,WEST ATLANTIC DISCOUNT PHARMACY LLC. -> W. ATLANTIC DISCOUNT PHARMACY LLC,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH32642,name_change,"Realo Specialty Care Pharmacy, LLC",MORRISVILLE,,,"REALO SPECIALTY CARE PHARMACY LLC -> Realo Specialty Care Pharmacy, LLC",,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH32951,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH32952,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH32973,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH33288,status_change,BELLEVIEW COMMUNITY PHARMACY LLC,LEESBURG,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH34903,status_change,Yorktown Pharmacy LLC,ELKINS PARK,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH35248,status_change,Achieve Pharmacy LLC,PALM HARBOR,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH36320,status_change,"CENTER CITY PHARMACY, LLC",WEST PALM BEACH,,,Clear -> Emerg Suspens,,,other
+FL,pharm-fl,2026-11-28,2026-12-05,PH9014,name_change,Azalia's Pharmacy and Discount Inc.,HIALEAH,,,AZALIA'S PHARMACY & DSCT INC -> Azalia's Pharmacy and Discount Inc.,,,other
