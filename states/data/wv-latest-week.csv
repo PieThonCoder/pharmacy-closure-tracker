@@ -2,11 +2,15 @@ state,source,window_from,window_to,license,event,name,city,last_status,issued,de
 WV,pharm-wv,2026-11-28,2026-12-05,EP0553923,appear,"Genesis Youth Crisis Center, Inc.",Parsons,,,,,,other
 WV,pharm-wv,2026-11-28,2026-12-05,EP0553924,appear,"Genesis Youth Crisis Center, Inc.",Clarksburg,,,,,,other
 WV,pharm-wv,2026-11-28,2026-12-05,EP0553925,appear,"Genesis Youth Crisis Center, Inc.",Clarksburg,,,,,,other
+WV,pharm-wv,2026-11-28,2026-12-05,MO0562414,appear,INZ Rx Solutions LLC,Louisville,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562419,appear,Lightning Rx Inc.,Delray Beach,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562420,appear,Everglades Pharmacy LLC,Sunrise,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562421,appear,Regents of the University of Michigan,Dexter,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562422,appear,Genesis Apothecary,Sugar Land,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562423,appear,108 Pharma Corp,Bloomingdale,,,,,Y,other
 WV,pharm-wv,2026-11-28,2026-12-05,MO0562426,appear,Corexa Pharmacy LLC,Lakeland,,,,,Y,other
+WV,pharm-wv,2026-11-28,2026-12-05,MO0562428,appear,"Avellum Health, LLC",Jupiter,,,,,Y,other
+WV,pharm-wv,2026-11-28,2026-12-05,MO0562429,appear,"Valescent Pharmaceuticals, Inc.",Centennial,,,,,Y,other
+WV,pharm-wv,2026-11-28,2026-12-05,NP0559431,appear,"Sisterville Center OPCO, LLC",Sistersville,,,,,,other
 WV,pharm-wv,2026-11-28,2026-12-05,MP0552417,name_change,"Charleston Area Medical Center, Inc.",Charleston,,,"CAMC Pharmacy #3 -> Charleston Area Medical Center, Inc.",,,other
 WV,pharm-wv,2026-11-28,2026-12-05,OP0552238,name_change,"Charleston Area Medical Center, Inc.",Hurricane,,,"CAMC Pharmacy #4 -> Charleston Area Medical Center, Inc.",,,other
