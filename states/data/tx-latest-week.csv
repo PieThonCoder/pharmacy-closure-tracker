@@ -1,36 +1,34 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,31753,disappear,MERCY AMBULATORY SURGERY CENTER OF DALLAS,DALLAS,Active,2017-12-12,last_status=Active,36370,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,33352,disappear,"NEIGHBORS EMERGENCY CENTER, A DEPT OF ALTUS BAYTOWN HOSPITAL",KINGWOOD,Active,2020-07-30,last_status=Active,36378,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35824,disappear,TOTAL POINT EMERGENCY CENTER - CYPRESS,CYPRESS,Active,2025-08-05,last_status=Active,36373,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35825,disappear,TOTAL POINT EMERGENCY CENTER - CONROE,CONROE,Active,2025-08-05,last_status=Active,36375,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36370,appear,HOPE AMBULATORY SURGERY CENTER LLC,DALLAS,,2026-11-29,issued=2026-11-29,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36371,appear,CYPRESS ENDOSCOPY CENTER LLC,HOUSTON,,2026-11-29,issued=2026-11-29,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36372,appear,THERAGENIX PHARMACY,MAYNARD,,2026-11-29,issued=2026-11-29,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36373,appear,TOTAL POINT EMERGENCY CENTER CYPRESS,CYPRESS,,2026-11-29,issued=2026-11-29,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36374,appear,UNIVERSITY CIRCLE SURGICAL CENTER LLC,KATY,,2026-11-29,issued=2026-11-29,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36375,appear,TOTAL POINT EMERGENCY CENTER CONROE,CONROE,,2026-11-29,issued=2026-11-29,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36376,appear,CVS PHARMACY #11604,ENGLEWOOD,,2026-11-30,issued=2026-11-30,,Y,chain
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36377,appear,ROMAN HEALTH PHARMACY LLC,TORRANCE,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36378,appear,NEIGHBORS EMERGENCY CENTER,KINGWOOD,,2026-11-30,issued=2026-11-30,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36379,appear,GIFTHEALTH PHARMACY AZ,MESA,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36380,appear,NEW VITALIS PHARMACY,LOUISVILLE,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36381,appear,AMGEN SAFETY NET FOUNDATION PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36382,appear,KEVZARA SANOFI SUPPORT PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,24133,status_change,CAREPHARM PHARMACY LTC,HOUSTON,,2005-05-23,Active -> Probation,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,29629,status_change,EAGLE PHARMACY,HOUSTON,,2014-11-06,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,31089,status_change,AAA RX PHARMACY,KATY,,2016-11-04,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,34516,status_change,LIBERTY RX PHARMACY LLC,STAFFORD,,2022-11-08,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,34519,status_change,JAYS APOTHECARY PHARMACY,MISSOURI CITY,,2022-11-14,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35447,status_change,TIB PHARMACY INC,NEWARK,,2024-08-08,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35457,status_change,GO MD PHARMACY LLC,MEMPHIS,,2024-08-16,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,35541,status_change,KROGER HEALTH CONNECT UA,COLUMBUS,,2024-11-25,Active -> Delinquent,,Y,chain
-TX,tx-pharmacy-sites,2026-11-28,2026-12-05,7096,status_change,ANDREWS COUNTY HEALTH DEPT,ANDREWS,,,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,31753,disappear,MERCY AMBULATORY SURGERY CENTER OF DALLAS,DALLAS,Active,2017-12-12,last_status=Active,36370,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,33352,disappear,"NEIGHBORS EMERGENCY CENTER, A DEPT OF ALTUS BAYTOWN HOSPITAL",KINGWOOD,Active,2020-07-30,last_status=Active,36378,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,35824,disappear,TOTAL POINT EMERGENCY CENTER - CYPRESS,CYPRESS,Active,2025-08-05,last_status=Active,36373,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,35825,disappear,TOTAL POINT EMERGENCY CENTER - CONROE,CONROE,Active,2025-08-05,last_status=Active,36375,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36370,appear,HOPE AMBULATORY SURGERY CENTER LLC,DALLAS,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36371,appear,CYPRESS ENDOSCOPY CENTER LLC,HOUSTON,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36372,appear,THERAGENIX PHARMACY,MAYNARD,,2026-11-29,issued=2026-11-29,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36373,appear,TOTAL POINT EMERGENCY CENTER CYPRESS,CYPRESS,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36374,appear,UNIVERSITY CIRCLE SURGICAL CENTER LLC,KATY,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36375,appear,TOTAL POINT EMERGENCY CENTER CONROE,CONROE,,2026-11-29,issued=2026-11-29,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36376,appear,CVS PHARMACY #11604,ENGLEWOOD,,2026-11-30,issued=2026-11-30,,Y,chain
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36377,appear,ROMAN HEALTH PHARMACY LLC,TORRANCE,,2026-11-30,issued=2026-11-30,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36378,appear,NEIGHBORS EMERGENCY CENTER,KINGWOOD,,2026-11-30,issued=2026-11-30,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36379,appear,GIFTHEALTH PHARMACY AZ,MESA,,2026-11-30,issued=2026-11-30,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36380,appear,NEW VITALIS PHARMACY,LOUISVILLE,,2026-11-30,issued=2026-11-30,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36381,appear,AMGEN SAFETY NET FOUNDATION PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36382,appear,KEVZARA SANOFI SUPPORT PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,24133,status_change,CAREPHARM PHARMACY LTC,HOUSTON,,2005-05-23,Active -> Probation,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Active -> Delinquent,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,29629,status_change,EAGLE PHARMACY,HOUSTON,,2014-11-06,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,31089,status_change,AAA RX PHARMACY,KATY,,2016-11-04,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,34516,status_change,LIBERTY RX PHARMACY LLC,STAFFORD,,2022-11-08,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,34519,status_change,JAYS APOTHECARY PHARMACY,MISSOURI CITY,,2022-11-14,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,35541,status_change,KROGER HEALTH CONNECT UA,COLUMBUS,,2024-11-25,Active -> Delinquent,,Y,chain
+TX,tx-pharmacy-sites,2026-11-29,2026-12-05,7096,status_change,ANDREWS COUNTY HEALTH DEPT,ANDREWS,,,Active -> Delinquent,,,other

@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-05T19:30:57+00:00",
+ "generated_utc": "2026-12-06T00:34:05+00:00",
  "window": {
   "from": "2026-11-07",
-  "to": "2026-12-05",
-  "requested_from": "2026-11-28",
+  "to": "2026-12-06",
+  "requested_from": "2026-11-29",
   "note": "from = earliest snapshot actually compared (weekly boards' latest file on or before the requested start)"
  },
  "recording_since": "2026-08-08",
@@ -15,7 +15,7 @@
   "disappear": 26,
   "disappear_active": 13,
   "disappear_active_nonres": 4,
-  "status_change": 56,
+  "status_change": 54,
   "name_change": 21,
   "relist": 1,
   "relicense": 8,
@@ -28,7 +28,7 @@
   "TX": {
    "appear": 16,
    "disappear": 4,
-   "status_change": 15,
+   "status_change": 13,
    "name_change": 0,
    "relist": 0,
    "disappear_active": 0,
@@ -39,7 +39,7 @@
    "disappear_active_other": 0,
    "appear_instate_chain": 0,
    "appear_instate_other": 11,
-   "total": 35
+   "total": 33
   },
   "CA": {
    "appear": 37,
@@ -505,7 +505,7 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-11-28",
+   "from": "2026-11-29",
    "to": "2026-12-05",
    "nppes": "Active in NPPES",
    "npi": "1164937272",
@@ -519,7 +519,7 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-11-28",
+   "from": "2026-11-29",
    "to": "2026-12-05",
    "nppes": "No confident match",
    "npi": "",
@@ -533,7 +533,7 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-11-28",
+   "from": "2026-11-29",
    "to": "2026-12-05",
    "nppes": "No confident match",
    "npi": "",
@@ -547,7 +547,7 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-11-28",
+   "from": "2026-11-29",
    "to": "2026-12-05",
    "nppes": "No confident match",
    "npi": "",
