@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T00:34:05+00:00",
+ "generated_utc": "2026-12-06T19:30:16+00:00",
  "window": {
   "from": "2026-11-07",
   "to": "2026-12-06",
@@ -506,7 +506,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-11-29",
-   "to": "2026-12-05",
+   "to": "2026-12-06",
    "nppes": "Active in NPPES",
    "npi": "1164937272",
    "relicense_of": "36370"
@@ -520,7 +520,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-11-29",
-   "to": "2026-12-05",
+   "to": "2026-12-06",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36378"
@@ -534,7 +534,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-11-29",
-   "to": "2026-12-05",
+   "to": "2026-12-06",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36375"
@@ -548,7 +548,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-11-29",
-   "to": "2026-12-05",
+   "to": "2026-12-06",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36373"
