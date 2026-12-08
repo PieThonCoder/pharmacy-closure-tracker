@@ -32,11 +32,13 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-08,29830,disappear,BAYLOR SCOTT & WHITE 
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,29982,disappear,STOCKMAN'S RX,STARKVILLE,Active,2015-05-07,last_status=Active,36352,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30060,disappear,CARECHOICE PHARMACY,GARLAND,Active,2015-06-30,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30586,disappear,PROJECT VIDA,EL PASO,Expired Pharm,2016-01-25,last_status=Expired Pharm,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30605,disappear,MEDLITE PHARMACY,HOUSTON,Active,2016-02-01,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30760,disappear,FIRST BAPTIST MEDICAL CENTER PHARMACY,DALLAS,Active,2016-04-06,last_status=Active,36335,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30776,disappear,AM PHARMACY,AUSTIN,Active,2016-04-14,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30814,disappear,JOHN HOLLIS PHARMACY,BRENTWOOD,Active,2016-05-06,last_status=Active,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30841,disappear,HEBRON PHARMACY,CARROLLTON,Active,2016-05-09,last_status=Active,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,31133,disappear,MEDICAL PLAZA PHARMACY,DALLAS,Active,2016-12-16,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,31267,disappear,FIESTA MLK PHARMACY,HOUSTON,Active,2017-02-08,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,31487,disappear,TX DEPT STATE HEALTH SERVICES GATESVILLE,GATESVILLE,Active,2017-07-05,last_status=Active,,,other
@@ -83,6 +85,7 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35162,disappear,FARMACIA CENTRAL RX #
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35293,disappear,MAJESTY PHARMACY LLC,CLEVELAND,Active,2024-03-22,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35352,disappear,NCHD MEMORIAL HOSPITAL,NACOGDOCHES,Active,2024-05-09,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35390,disappear,THIS WAY PHARMACY,LAKE JACKSON,Active,2024-06-21,last_status=Active,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35464,disappear,MESILLA VALLEY PHARMACY & CONSULTING,LAS CRUCES,Active,2024-08-20,last_status=Active,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35498,disappear,FIELDS PHARMACY LLC,WALLER,Active,2024-10-04,last_status=Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,35618,disappear,"MOUNT OLYMPUS COMPOUNDING, LLC",DRAPER,Active,2025-01-30,last_status=Active,,Y,other
@@ -245,6 +248,10 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36382,appear,KEVZARA SANOFI SUPPORT P
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-08-09,2026-12-08,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,10666,status_change,WALGREENS #07251,HOUSTON,,1984-08-13,Active -> Probation,,,chain
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,19541,status_change,SURGERY SPECIALTY HOSPITALS OF AMERICA SOUTHEAST HOUSTON,PASADENA,,1999-04-23,Active -> Revocation,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,20458,status_change,"MEDICAL PLAZA PHARMACY, INC",CORPUS CHRISTI,,2000-07-07,Delinquent -> Expired Pharm,,,other
@@ -261,7 +268,6 @@ TX,tx-pharmacy-sites,2026-08-09,2026-12-08,25308,status_change,COLLEGE PHARMACY,
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,26325,name_change,COLLIN COUNTY PUBLIC HEALTH,MCKINNEY,,2009-01-29,COLLIN COUNTY HEALTH CARE SERVICES -> COLLIN COUNTY PUBLIC HEALTH,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,26943,status_change,CVS/PHARMACY #1037,BASTROP,,2010-05-28,Probation -> Active,,,chain
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,26996,status_change,ACCESS HEALTH MISSOURI CITY CENTER,MISSOURI CITY,,2010-06-30,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-08-09,2026-12-08,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Active -> Delinquent,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,28141,status_change,CHEBYCARE PHARMACY LLC,GARLAND,,2012-07-19,Delinquent -> Active,,,other
 TX,tx-pharmacy-sites,2026-08-09,2026-12-08,28216,status_change,CVS/PHARMACY #10140,THE WOODLANDS,,2012-08-29,Active -> Probation,,,chain

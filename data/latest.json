@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T00:42:59+00:00",
+ "generated_utc": "2026-12-08T22:35:02+00:00",
  "window": {
   "from": "2026-11-07",
   "to": "2026-12-08",
@@ -10,36 +10,36 @@
  "jurisdictions": 16,
  "boards_with_new_roster_in_window": 11,
  "totals": {
-  "appear": 92,
-  "appear_instate": 50,
-  "disappear": 23,
+  "appear": 96,
+  "appear_instate": 54,
+  "disappear": 26,
   "disappear_active": 13,
   "disappear_active_nonres": 4,
-  "status_change": 54,
+  "status_change": 53,
   "name_change": 21,
   "relist": 1,
-  "relicense": 5,
+  "relicense": 8,
   "disappear_active_chain": 0,
   "disappear_active_other": 13,
   "appear_instate_chain": 3,
-  "appear_instate_other": 47
+  "appear_instate_other": 51
  },
  "by_state": {
   "TX": {
-   "appear": 10,
-   "disappear": 1,
-   "status_change": 13,
+   "appear": 14,
+   "disappear": 4,
+   "status_change": 12,
    "name_change": 0,
    "relist": 0,
    "disappear_active": 0,
    "disappear_active_nonres": 0,
-   "relicense": 1,
-   "appear_instate": 6,
+   "relicense": 4,
+   "appear_instate": 10,
    "disappear_active_chain": 0,
    "disappear_active_other": 0,
    "appear_instate_chain": 0,
-   "appear_instate_other": 6,
-   "total": 24
+   "appear_instate_other": 10,
+   "total": 30
   },
   "CA": {
    "appear": 37,
@@ -496,6 +496,48 @@
    "nppes": "Active in NPPES",
    "npi": "1215654215",
    "relicense_of": ""
+  },
+  {
+   "st": "TX",
+   "name": "LEGACY ER",
+   "city": "N RICHLND HLS",
+   "key": "30595",
+   "state": "TX",
+   "nonresident": false,
+   "last_status": "Active",
+   "from": "2026-12-01",
+   "to": "2026-12-08",
+   "nppes": "Active in NPPES",
+   "npi": "1104086941",
+   "relicense_of": "36387"
+  },
+  {
+   "st": "TX",
+   "name": "LEGACY ER & URGENT CARE",
+   "city": "MCKINNEY",
+   "key": "30931",
+   "state": "TX",
+   "nonresident": false,
+   "last_status": "Active",
+   "from": "2026-12-01",
+   "to": "2026-12-08",
+   "nppes": "No confident match",
+   "npi": "",
+   "relicense_of": "36386"
+  },
+  {
+   "st": "TX",
+   "name": "LEGACY ER & URGENT CARE",
+   "city": "PROSPER",
+   "key": "35425",
+   "state": "TX",
+   "nonresident": false,
+   "last_status": "Active",
+   "from": "2026-12-01",
+   "to": "2026-12-08",
+   "nppes": "No confident match",
+   "npi": "",
+   "relicense_of": "36388"
   },
   {
    "st": "TX",

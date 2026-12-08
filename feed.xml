@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Pharmacy Closure Tracker</title><link>https://piethoncoder.github.io/pharmacy-closure-tracker/</link>
 <description>The pharmacy closures the registries miss - recorded from state board rosters before the boards delete them.</description>
-<item><title>Week ending 2026-12-08: 23 removed, 92 new</title>
+<item><title>Week ending 2026-12-08: 26 removed, 96 new</title>
 <link>https://piethoncoder.github.io/pharmacy-closure-tracker/#this-week</link><guid isPermaLink="false">week-2026-W50</guid>
-<pubDate>Tue, 08 Dec 2026 00:42:59 +0000</pubDate>
-<description>23 licenses removed (13 while listed Active), 92 new, 75 status/name changes across 10 boards (11 rosters); snapshots compared 2026-11-07 to 2026-12-08.</description></item>
+<pubDate>Tue, 08 Dec 2026 22:35:02 +0000</pubDate>
+<description>26 licenses removed (13 while listed Active), 96 new, 74 status/name changes across 10 boards (11 rosters); snapshots compared 2026-11-07 to 2026-12-08.</description></item>
 </channel></rss>
