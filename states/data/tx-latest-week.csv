@@ -1,31 +1,22 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,33352,disappear,"NEIGHBORS EMERGENCY CENTER, A DEPT OF ALTUS BAYTOWN HOSPITAL",KINGWOOD,Active,2020-07-30,last_status=Active,36378,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36376,appear,CVS PHARMACY #11604,ENGLEWOOD,,2026-11-30,issued=2026-11-30,,Y,chain
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36377,appear,ROMAN HEALTH PHARMACY LLC,TORRANCE,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36378,appear,NEIGHBORS EMERGENCY CENTER,KINGWOOD,,2026-11-30,issued=2026-11-30,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36379,appear,GIFTHEALTH PHARMACY AZ,MESA,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36380,appear,NEW VITALIS PHARMACY,LOUISVILLE,,2026-11-30,issued=2026-11-30,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36381,appear,AMGEN SAFETY NET FOUNDATION PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36382,appear,KEVZARA SANOFI SUPPORT PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,24133,status_change,CAREPHARM PHARMACY LTC,HOUSTON,,2005-05-23,Active -> Probation,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,27263,status_change,"RX OUTREACH, INC",MARYLAND HEIGHTS,,2010-11-22,Active -> Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,29629,status_change,EAGLE PHARMACY,HOUSTON,,2014-11-06,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,31089,status_change,AAA RX PHARMACY,KATY,,2016-11-04,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,34516,status_change,LIBERTY RX PHARMACY LLC,STAFFORD,,2022-11-08,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,34519,status_change,JAYS APOTHECARY PHARMACY,MISSOURI CITY,,2022-11-14,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Active -> Delinquent,,,other
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,35541,status_change,KROGER HEALTH CONNECT UA,COLUMBUS,,2024-11-25,Active -> Delinquent,,Y,chain
-TX,tx-pharmacy-sites,2026-12-01,2026-12-08,7096,status_change,ANDREWS COUNTY HEALTH DEPT,ANDREWS,,,Active -> Delinquent,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36381,appear,AMGEN SAFETY NET FOUNDATION PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36382,appear,KEVZARA SANOFI SUPPORT PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,17425,status_change,DANA'S PHARMACY,SPUR,,1996-11-21,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,24133,status_change,CAREPHARM PHARMACY LTC,HOUSTON,,2005-05-23,Active -> Probation,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,26267,status_change,HEALTHWAREHOUSE.COM,FLORENCE,,2008-11-26,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,33497,status_change,ISORX SAN ANGELO,SAN ANGELO,,2020-11-02,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,34513,status_change,SWYFT SCRIPTS - DFW,HURST,,2022-11-01,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-12-02,2026-12-08,35545,status_change,FUZERX HAYWARD,HAYWARD,,2024-11-26,Delinquent -> Active,,Y,other
