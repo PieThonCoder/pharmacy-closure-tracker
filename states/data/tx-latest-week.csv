@@ -1,24 +1,23 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,33084,disappear,VALLEY VIEW PHARMACY,FARMERS BRANCH,Active,2020-01-24,last_status=Active,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,35494,disappear,JASE PHARMACY,DRAPER,Delinquent,2024-10-01,last_status=Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36381,appear,AMGEN SAFETY NET FOUNDATION PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36382,appear,KEVZARA SANOFI SUPPORT PHARMACY,LEWISVILLE,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36383,appear,EAST TEXAS COMMUNITY CLINIC PHARMACY,AMARILLO,,2026-12-03,issued=2026-12-03,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36390,appear,SAWYER RX,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36391,appear,ISLAND RX,TEXAS CITY,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,36392,appear,BIOGRX COMPOUNDING PHARMACY,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,33332,name_change,FUZERX DENVER,DENVER,,2020-07-16,ALTO PHARMACY -> FUZERX DENVER,,Y,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,33497,status_change,ISORX SAN ANGELO,SAN ANGELO,,2020-11-02,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
-TX,tx-pharmacy-sites,2026-12-03,2026-12-10,35545,status_change,FUZERX HAYWARD,HAYWARD,,2024-11-26,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,33084,disappear,VALLEY VIEW PHARMACY,FARMERS BRANCH,Active,2020-01-24,last_status=Active,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35494,disappear,JASE PHARMACY,DRAPER,Delinquent,2024-10-01,last_status=Delinquent,,Y,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36390,appear,SAWYER RX,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36391,appear,ISLAND RX,TEXAS CITY,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36392,appear,BIOGRX COMPOUNDING PHARMACY,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36393,appear,LUXE APOTHECARY,MCKINNEY,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36394,appear,BIOFORM COMPOUNDING,HOUSTON,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36395,appear,TEXAS ARTHRITIS PHARMACY,EL PASO,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,25953,name_change,WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),HENRICO,,2008-03-20,WESTWOOD PHARMACY CLINICAL SERVICES -> WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),,Y,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,33332,name_change,FUZERX DENVER,DENVER,,2020-07-16,ALTO PHARMACY -> FUZERX DENVER,,Y,other
+TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
