@@ -1,190 +1,93 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,33084,disappear,VALLEY VIEW PHARMACY,FARMERS BRANCH,Active,2020-01-24,last_status=Active,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35494,disappear,JASE PHARMACY,DRAPER,Delinquent,2024-10-01,last_status=Delinquent,,Y,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36384,appear,NEIGHBORHOOD LTC PHARMACY,SAN ANTONIO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36385,appear,"KLINIC PHARMACY HUB SERVICES, LLC",PLANO,,2026-12-04,issued=2026-12-04,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36390,appear,SAWYER RX,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36391,appear,ISLAND RX,TEXAS CITY,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36392,appear,BIOGRX COMPOUNDING PHARMACY,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36393,appear,LUXE APOTHECARY,MCKINNEY,,2026-12-09,issued=2026-12-09,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36394,appear,BIOFORM COMPOUNDING,HOUSTON,,2026-12-09,issued=2026-12-09,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,36395,appear,TEXAS ARTHRITIS PHARMACY,EL PASO,,2026-12-09,issued=2026-12-09,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,17395,status_change,WEST TEXAS A&M UNIVERSITY STUDENT MEDICAL SVCS PHARMACY,CANYON,,1996-10-23,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,25953,name_change,WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),HENRICO,,2008-03-20,WESTWOOD PHARMACY CLINICAL SERVICES -> WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),,Y,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,33332,name_change,FUZERX DENVER,DENVER,,2020-07-16,ALTO PHARMACY -> FUZERX DENVER,,Y,other
-TX,tx-pharmacy-sites,2026-12-04,2026-12-11,35504,status_change,RLS(USA) INC,LIVINGSTON,,2024-10-16,Delinquent -> Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,LSC-101835,disappear,Polaris Home Infusion,Glendora,Delinquent,2023-11-21,last_status=Delinquent,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2196,disappear,Esi Mail Pharmacy Service Inc Dba Express Scripts,Troy,Active,2018-12-20,last_status=Active,NRP-3260,Y,chain
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2356,disappear,Promesa Health Pharmacy,Omaha,Active,2022-06-02,last_status=Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2574,disappear,Rochester Health Mart Pharmacy,Rochester,Active,2022-03-24,last_status=Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2830,disappear,Manifest Pharmacy,Greer,Active,2023-03-13,last_status=Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2959,disappear,Ridgeway Pharmacy Ltd Dba Ridgeway Pharmacy Closed Door,Victor,Active,2024-04-09,last_status=Active,NRP-3298,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-32790,disappear,Morongo Indian Clinic Pharmacy,Banning,Active,1986-10-22,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-41861,disappear,Tahoe Forest Pharmacy,Truckee,Active,1997-01-30,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-43282,disappear,St James Pharmacy,Cudahy,Active,1998-04-01,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-44879,disappear,Beyond The Pharmacy,Los Angeles,Active,2000-07-11,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-45743,disappear,Dolphin Health Pharmacy,Oakland,Active,2002-02-07,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-53577,disappear,Crystal Medical Center Pharmacy,Oroville,Active,2016-01-07,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-55845,disappear,Central Pharmacy,Santa Monica,Active,2018-02-12,last_status=Active,PHY-61712,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-58788,disappear,Allcare Pharmacy,Victorville,Active,2022-10-31,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-58804,disappear,Farmacia De Anza,Calexico,Active,2023-09-07,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-59535,disappear,Medcare Medical Pharmacy,Seal Beach,Active,2024-06-04,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-59606,disappear,Primecare Pharmacy,Westlake Village,Active,2025-08-01,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-60505,disappear,Novel Ltc,Sylmar,Active,2024-11-12,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-60644,disappear,Story Road Pharmacy Inc,San Jose,Active,2025-10-01,last_status=Active,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61607,disappear,South Bay Pharmacy,Redondo Beach,Active,2026-07-17,last_status=Active,PHY-61792,,other
-CA,pharm-ca,2026-11-07,2026-12-05,LSC-102134,appear,Pharmalogic Los Angeles,Los Angeles,,2026-11-23,issued=2026-11-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3129,appear,Sina Drug Llc Dba Onco360,Scottsdale,,2026-11-19,issued=2026-11-19,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3170,appear,Us Compounding Factory Llc,Hicksville,,2026-11-24,issued=2026-11-24,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3192,appear,Pro-Spectus Health Solutions Llc,Addison,,2026-11-10,issued=2026-11-10,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3221,appear,Rx Co Pharmacy Llc,West Jordan,,2026-11-20,issued=2026-11-20,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3246,appear,Onepoint Patient Care,Las Vegas,,2026-11-20,issued=2026-11-20,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3259,appear,Rochester Health Mart Pharmacy,Rochester,,2026-11-19,issued=2026-11-19,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3260,appear,Esi Mail Pharmacy Service Inc Dba Express Scripts,Troy,,2026-11-20,issued=2026-11-20,,Y,chain
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3291,appear,Medivera Compounding Pharmacy,Troy,,2026-11-20,issued=2026-11-20,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3298,appear,Ridgeway Pharmacy Closed Door,Victor,,2026-11-03,issued=2026-11-03,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3299,appear,Chorus Healthcare Inc,Mt Laurel,,2026-11-20,issued=2026-11-20,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3300,appear,Manifest Pharmacy,Greer,,2026-11-03,issued=2026-11-03,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61470,appear,Cvs/pharmacy # 11624,Hayward,,2026-11-19,issued=2026-11-19,,,chain
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61487,appear,Max Drugs Inc,Van Nuys,,2026-11-09,issued=2026-11-09,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61494,appear,Wahle Pharmacy,Aliso Viejo,,2026-11-23,issued=2026-11-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61514,appear,Nurx Pharmacy,North Hollywood,,2026-11-20,issued=2026-11-20,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61550,appear,Lotus Care Pharmacy Llc,Sacramento,,2026-11-16,issued=2026-11-16,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61566,appear,The Pharmacy House,Encino,,2026-11-06,issued=2026-11-06,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61588,appear,Arise Pharmacy,Corona,,2026-11-23,issued=2026-11-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61591,appear,Morongo Indian Clinic Pharmacy,Banning,,2026-10-23,issued=2026-10-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61601,appear,King City Pharmacy,King City,,2026-11-16,issued=2026-11-16,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61614,appear,San Antonio Regional Hospital Outpatient Pharmacy,Rancho Cucamonga,,2026-11-30,issued=2026-11-30,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61618,appear,Adventist Health Community Pharmacy Bakersfield,Bakersfield,,2026-11-02,issued=2026-11-02,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61629,appear,Dolphin Health Pharmacy,San Leandro,,2026-11-20,issued=2026-11-20,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61650,appear,Curarx Pharmacy,Santa Ana,,2026-11-09,issued=2026-11-09,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61654,appear,Primecare Pharmacy,Westlake Village,,2026-11-04,issued=2026-11-04,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61712,appear,Central Pharmacy,Santa Monica,,2026-11-13,issued=2026-11-13,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61715,appear,Omni Family Health,Bakersfield,,2026-11-17,issued=2026-11-17,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61716,appear,Daily Rx Inc,Sylmar,,2026-11-02,issued=2026-11-02,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61726,appear,Farmacia Del Valle,Lamont,,2026-11-23,issued=2026-11-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61728,appear,St James Pharmacy,Cudahy,,2026-11-23,issued=2026-11-23,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61730,appear,Kaiser Permanente Pharmacy #317,Los Angeles,,2026-11-04,issued=2026-11-04,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61733,appear,Js Pharmacy,San Bernardino,,2026-11-02,issued=2026-11-02,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61758,appear,Corewell Health,Sylmar,,2026-11-24,issued=2026-11-24,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61781,appear,Valley Community Pharmacy,Imperial,,2026-11-19,issued=2026-11-19,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61789,appear,Sam's Pharmacy #10-7718,Visalia,,2026-11-17,issued=2026-11-17,,,chain
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61792,appear,South Bay Pharmacy,Redondo Beach,,2026-11-02,issued=2026-11-02,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-1984,status_change,Schrafts 2.0 Llc,Cedar Knolls,,2017-12-13,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2128,status_change,Bell Pharmacy,Camden,,2019-12-05,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2175,status_change,Transcript Pharmacy,Flowood,,2018-12-12,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2186,status_change,Esi Mail Pharmacy Service Inc Dba Express Scripts,Albuquerque,,2018-12-20,Active -> Delinquent,,Y,chain
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2441,status_change,Allmedrx Specialty Pharmacy,Palm Beach Gardens,,2022-12-15,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2714,status_change,Smith Pharmacy,Little Chute,,2022-11-14,Delinquent -> Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2773,status_change,Raff & Hall Family Park,Lubbock,,2024-12-27,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2906,status_change,Gogomeds West,Scottsdale,,2024-12-13,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-2914,status_change,Matthew 725 Inc Dba Thrive Pharmacy,Jacksonville,,2025-09-22,Delinquent -> Active,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3010,status_change,Hy-Vee Mail Order,Des Moines,,2025-11-25,Delinquent -> Active,,Y,chain
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3031,name_change,Fuzerx Cincinnati Llc Dba Fuzerx Cincinnati,Sharonville,,2024-10-01,Seven Hills Pharmacy Llc Dba Fuzerx Cincinnati -> Fuzerx Cincinnati Llc Dba Fuzerx Cincinnati,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3032,name_change,Fuzerx Brooklyn Llc Dba Fuzerx Brooklyn,Brooklyn,,2024-10-01,Truepill Ny Llc Dba Fuzerx Brooklyn -> Fuzerx Brooklyn Llc Dba Fuzerx Brooklyn,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3033,name_change,Fuzerx Miami Inc Dba Fuzerx Miami,North Miami Beach,,2024-10-01,"Nmb Pharmacy, Inc Dba Fuzerx Miami -> Fuzerx Miami Inc Dba Fuzerx Miami",,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3053,name_change,John Jay Pharmacy Llc,Chesterfield,,2024-11-13,Script Partner Pharmacy Llc -> John Jay Pharmacy Llc,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3184,name_change,Innovative Rx Llc Dba Telederm.Me,Fishers,,2026-07-30,Innovative Rx Llc -> Innovative Rx Llc Dba Telederm.Me,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-3212,status_change,Beaker Pharmacy,Mckinney,,2025-12-19,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-614,status_change,University Pharmacy,Salt Lake City,,2004-12-10,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-918,status_change,Prolab Pharmacy,Paris,,2008-12-03,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,NRP-926,status_change,Animal Rx Pharmacy,Edwardsville,,2008-12-30,Active -> Delinquent,,Y,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-49945,status_change,Austin's Pharmacy,Blythe,,2009-12-10,Active -> Delinquent,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-56992,status_change,Rogers Pharmacy,Ventura,,2018-12-27,Active -> Delinquent,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-57448,status_change,Linco Pharmacy Inc,Los Angeles,,2019-12-30,Active -> Delinquent,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-59233,name_change,Starling Easyrx,Westminster,,2023-11-28,Toi Easy Rx -> Starling Easyrx,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-60061,name_change,Fuzerx Hayward Inc Dba Fuzerx Hayward,Hayward,,2024-10-01,Fuzerx Hayward -> Fuzerx Hayward Inc Dba Fuzerx Hayward,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-60710,name_change,Csi Pharmacy,Orange,,2025-08-22,Aloha Pharmacy # 3 -> Csi Pharmacy,,,other
-CA,pharm-ca,2026-11-07,2026-12-05,PHY-61368,name_change,Blue Swan Pharmacy - Huntington Park,Huntington Park,,2026-01-13,Rhone Pharmacy Huntington Park -> Blue Swan Pharmacy - Huntington Park,,,other
-OH,pharm-oh,2026-11-28,2026-12-05,022029350,disappear,"MDCS, MEDICATION & DISEASE CONSULTING SERVICES",MIDDLEFIELD,Active,2010-03-08,last_status=Active,,,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001119,disappear,NI9 Health Group,Tomball,Active,2026-08-20,last_status=Active,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001064,relist,Evoluciona Pharma,Stafford,,2026-04-27,issued=2026-04-27 predates the earlier snapshot by >90d (renewal re-listing),,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001165,appear,SP Care LLC,St George,,2026-12-01,issued=2026-12-01,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001167,appear,Ridge EZ Pharmacy Inc,Brooklyn,,2026-12-03,issued=2026-12-03,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001168,appear,Life Tree Pharmacy Services Inc,Collegeville,,2026-12-03,issued=2026-12-03,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0240000001,name_change,FuzeRx Hayward Inc.,Hayward,,2018-05-10,POSTMEDS -> FuzeRx Hayward Inc.,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242000261,name_change,FuzeRx Pharmacy LLC,Denver,,2021-02-03,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054023713,appear,WHEELER'S CUSTOM COMPOUNDING INC,LEXINGTON,,2026-11-30,issued=2026-11-30,,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054023723,appear,POTTERS HOUSE APOTHECARY,PEORIA,,2026-11-30,issued=2026-11-30,,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054022067,status_change,"LEHIGH PHARMACY & SUPPLIES, INC",CAPE CORAL,,2021-10-22,INOPERATIVE -> ACTIVE,,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054022489,name_change,MOBE LLC,MINNEAPOLIS,,2023-04-17,"MOBE, LLC -> MOBE LLC",,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054022859,status_change,OLIVE TREE PHARMACY CO,RIO RANCHO,,2024-08-27,NOT RENEWED -> ACTIVE,,Y,other
-IL,pharm-il,2026-11-28,2026-12-05,054023391,name_change,OAKDELL COMPOUNDING PHARMACY LLC,SAN ANTONIO,,2026-08-13,"OAKDELL COMPOUNDING PHARMACY, LLC -> OAKDELL COMPOUNDING PHARMACY LLC",,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,EP0553923,appear,"Genesis Youth Crisis Center, Inc.",Parsons,,,,,,other
-WV,pharm-wv,2026-11-28,2026-12-05,EP0553924,appear,"Genesis Youth Crisis Center, Inc.",Clarksburg,,,,,,other
-WV,pharm-wv,2026-11-28,2026-12-05,EP0553925,appear,"Genesis Youth Crisis Center, Inc.",Clarksburg,,,,,,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562414,appear,INZ Rx Solutions LLC,Louisville,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562419,appear,Lightning Rx Inc.,Delray Beach,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562420,appear,Everglades Pharmacy LLC,Sunrise,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562421,appear,Regents of the University of Michigan,Dexter,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562422,appear,Genesis Apothecary,Sugar Land,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562423,appear,108 Pharma Corp,Bloomingdale,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562426,appear,Corexa Pharmacy LLC,Lakeland,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562428,appear,"Avellum Health, LLC",Jupiter,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,MO0562429,appear,"Valescent Pharmaceuticals, Inc.",Centennial,,,,,Y,other
-WV,pharm-wv,2026-11-28,2026-12-05,NP0559431,appear,"Sisterville Center OPCO, LLC",Sistersville,,,,,,other
-WV,pharm-wv,2026-11-28,2026-12-05,MP0552417,name_change,"Charleston Area Medical Center, Inc.",Charleston,,,"CAMC Pharmacy #3 -> Charleston Area Medical Center, Inc.",,,other
-WV,pharm-wv,2026-11-28,2026-12-05,OP0552238,name_change,"Charleston Area Medical Center, Inc.",Hurricane,,,"CAMC Pharmacy #4 -> Charleston Area Medical Center, Inc.",,,other
-CO,pharm-co,2026-11-28,2026-12-05,1680000341,appear,Palace Drug East llc,Canon City,,2026-12-02,issued=2026-12-02,,,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004753,appear,CREATIVE COMPOUNDING RX LLC,ARLINGTON,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004758,appear,VITAL CARE OF SARASOTA LLC,BRADENTON,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004759,appear,GIBSON PHARMACY SERVICES LLC,MURRAY,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004769,appear,PHARMACIST ON DEMAND LLC,AUSTIN,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004790,appear,INSIGHT CHICAGO INC,CHICAGO,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004792,appear,CROSSROADS RX INC,LIVINGSTON,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004793,appear,"InjuryRx Pharmacy, LLC",SANDY SPRINGS,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004794,appear,SEVEN BRIDGES SPECIALTY LLC,CANONSBURG,,2026-11-23,issued=2026-11-23,,Y,other
-CT*,pharm-ct-out,2026-11-28,2026-12-05,PCN.0004600,name_change,CALIBER PHARMACY,PELHAM,,2026-01-29,"237 CAHABA VALLEY, LLC -> CALIBER PHARMACY",,Y,other
-DE,pharm-de,2026-11-28,2026-12-05,A9-0013407,appear,"Amber Enterprises, Inc DBA Amber Specialty Pharmacy",OMAHA,,2026-11-30,issued=2026-11-30,,Y,other
-DE,pharm-de,2026-11-28,2026-12-05,A3-0000888,status_change,Fulcrum Pharmacy Management Inc.,WILMINGTON,,2008-08-27,Active -> Closed,,,other
-DE,pharm-de,2026-11-28,2026-12-05,A3-0000896,status_change,RADIUS RX DIRECT INC.,WILMINGTON,,2009-01-12,Active -> Closed,,,other
-DE,pharm-de,2026-11-28,2026-12-05,A3-0011120,status_change,RADIUS RX DIRECT INC.,WILMINGTON,,2026-12-01,Inactive -> Active,,,other
-DE,pharm-de,2026-11-28,2026-12-05,A3-0011123,status_change,Fulcrum Pharmacy Management Inc.,WILMINGTON,,2026-12-01,Inactive -> Active,,,other
-RI,pharm-ri,2026-11-28,2026-12-05,PHN12977,appear,EVERDIRECT PHARMACY LLC,FORT LAUDERDALE,,2026-12-02,issued=2026-12-02,,Y,other
-RI,pharm-ri,2026-11-28,2026-12-05,PHN12978,appear,EVERGLADES PHARMACY LLC,SUNRISE,,2026-12-02,issued=2026-12-02,,Y,other
-RI,pharm-ri,2026-11-28,2026-12-05,PHN12979,appear,PUREHEALTH COMPOUNDING LLC,HARLEYSVILLE,,2026-12-02,issued=2026-12-02,,Y,other
-RI,pharm-ri,2026-11-28,2026-12-05,PHN12980,appear,PHARMARA HEALTH INC DBA LOW COST DRUG,MCKINNEY,,2026-12-02,issued=2026-12-02,,Y,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36797,appear,90 MILLAS FARMACIA INC,OLYMPIA HEIGHTS,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36798,appear,DirectScripts LLC,BOCA RATON,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36799,appear,"WAL-MART STORES EAST, LP",FORT MYERS,,,,,,chain
-FL,pharm-fl,2026-11-28,2026-12-05,PH36800,appear,"Stonegate Pharmacy, LP",AUSTIN,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36801,appear,"MAO Pharmacy, Inc.",RICHMOND,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36802,appear,Trusted care pharmacy inc,MARCO ISLAND,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36803,appear,"Beta Bionics, Inc.",MASON,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36804,appear,"Potter's House Apothecary, LLC",PEORIA,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36805,appear,NEXON PHARMACY LLC,LEESBURG,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36806,appear,"Weitzner M.D., Yonker, D.O., & Kaine M.D., PA",SARASOTA,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36807,appear,"Gulf Health Hospitals, Inc.",DAPHNE,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36808,appear,The Queen RX Inc.,ORANGE,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36809,appear,MARION COUMMUNITY HOSPITAL INC.,OCALA,,,,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH20721,status_change,"Holiday CVS, L.L.C.",MIAMI BEACH,,,Clear -> Closed,,,chain
-FL,pharm-fl,2026-11-28,2026-12-05,PH21145,status_change,HYGEIA HOLDINGS LLC,LARGO,,,Obligations -> Clear,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH21781,name_change,"PHYSICIANS OF WINTER HAVEN, LLC",WINTER HAVEN,,,"PHYSICIANS OF WINTER HAVEN -> PHYSICIANS OF WINTER HAVEN, LLC",,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH24825,status_change,LUCKY PHARMS INC,BELLE GLADE,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH25425,status_change,TOWN AND COUNTRY PHARMACY,JACKSONVILLE,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH27104,status_change,RX-MART PHARMACY LLC,SAINT AUGUSTINE,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH28242,status_change,A AND B PHARMACEUTICAL SERVICES INC,BUNNELL,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH28499,status_change,"HOLIDAY CVS, LLC",SUNNY ISLES BEACH,,,Clear -> Closed,,,chain
-FL,pharm-fl,2026-11-28,2026-12-05,PH28513,status_change,"HOLIDAY CVS, LLC",MIAMI,,,Clear -> Closed,,,chain
-FL,pharm-fl,2026-11-28,2026-12-05,PH28614,status_change,"ADVANCED RX DERM, LLC",LONGWOOD,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH28655,status_change,TAMPA MINIMALLY INVASIVE SPINE SURGERY CENTER,TAMPA,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH30060,name_change,JIGNESH L.L.C,PERRY,,,JIGNESH LLC -> JIGNESH L.L.C,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH31313,status_change,"Baptist Surgery and Endoscopy Centers, LLC",MIAMI BEACH,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH32392,name_change,W. ATLANTIC DISCOUNT PHARMACY LLC,DELRAY BEACH,,,WEST ATLANTIC DISCOUNT PHARMACY LLC. -> W. ATLANTIC DISCOUNT PHARMACY LLC,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH32642,name_change,"Realo Specialty Care Pharmacy, LLC",MORRISVILLE,,,"REALO SPECIALTY CARE PHARMACY LLC -> Realo Specialty Care Pharmacy, LLC",,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH32951,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH32952,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH32973,status_change,OP PHARMACY LLC,MIRAMAR,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH33288,status_change,BELLEVIEW COMMUNITY PHARMACY LLC,LEESBURG,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH34903,status_change,Yorktown Pharmacy LLC,ELKINS PARK,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH35248,status_change,Achieve Pharmacy LLC,PALM HARBOR,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH36320,status_change,"CENTER CITY PHARMACY, LLC",WEST PALM BEACH,,,Clear -> Emerg Suspens,,,other
-FL,pharm-fl,2026-11-28,2026-12-05,PH9014,name_change,Azalia's Pharmacy and Discount Inc.,HIALEAH,,,AZALIA'S PHARMACY & DSCT INC -> Azalia's Pharmacy and Discount Inc.,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,30595,disappear,LEGACY ER,N RICHLND HLS,Active,2016-01-27,last_status=Active,36387,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,30931,disappear,LEGACY ER & URGENT CARE,MCKINNEY,Active,2016-07-21,last_status=Active,36386,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,33084,disappear,VALLEY VIEW PHARMACY,FARMERS BRANCH,Active,2020-01-24,last_status=Active,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,35425,disappear,LEGACY ER & URGENT CARE,PROSPER,Active,2024-07-19,last_status=Active,36388,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,35494,disappear,JASE PHARMACY,DRAPER,Delinquent,2024-10-01,last_status=Delinquent,,Y,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36386,appear,METHODIST LEGACY ER & URGENT CARE,MCKINNEY,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36387,appear,METHODIST LEGACY ER & URGENT CARE,N RICHLND HLS,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36388,appear,METHODIST LEGACY ER & URGENT CARE,PROSPER,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36389,appear,PRIORITY EMERGENCY ROOM,ROCKWALL,,2026-12-07,issued=2026-12-07,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36390,appear,SAWYER RX,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36391,appear,ISLAND RX,TEXAS CITY,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36392,appear,BIOGRX COMPOUNDING PHARMACY,HOUSTON,,2026-12-08,issued=2026-12-08,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36393,appear,LUXE APOTHECARY,MCKINNEY,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36394,appear,BIOFORM COMPOUNDING,HOUSTON,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36395,appear,TEXAS ARTHRITIS PHARMACY,EL PASO,,2026-12-09,issued=2026-12-09,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,36396,appear,PAW PAW VILLAGE PHARMACY,PAW PAW,,2026-12-10,issued=2026-12-10,,Y,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,25953,name_change,WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),HENRICO,,2008-03-20,WESTWOOD PHARMACY CLINICAL SERVICES -> WESTWOOD PHARMACY CLINICAL SERVICES (RICHMOND CI),,Y,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,27251,status_change,"SOUTH TEXAS AMBULATORY SURGERY CENTER, PLLC",SAN ANTONIO,,2010-11-15,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-05,2026-12-12,33332,name_change,FUZERX DENVER,DENVER,,2020-07-16,ALTO PHARMACY -> FUZERX DENVER,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,022475100,disappear,ISLAND COMPOUNDING PHARMACY,GROSSE ILE,Active,2015-02-17,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0232000678,appear,University Hospitals Cleveland Medical Center,MENTOR,,2026-12-09,issued=2026-12-09,,,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242001169,appear,IPharma LLc,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242001170,appear,Houston Rx,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,022696700,name_change,"HYVACS, LLC",OMAHA,,2017-03-07,"HY-VEE PHARMACY SOLUTIONS -> HYVACS, LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242000639,name_change,FuzeRx Pharmacy LLC,Austin,,2024-07-10,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242000990,name_change,FuzeRx Pharmacy LLC,Lewisville,,2025-09-30,Alto Pharmacy LLC -> FuzeRx Pharmacy LLC,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023553,appear,OPTUM INFUSION SERVICES 553 LLC,RALEIGH,,2026-12-10,issued=2026-12-10,,Y,chain
+IL,pharm-il,2026-12-05,2026-12-12,054023594,appear,NORTH AMERICAN CUSTOM LABORATORIES LLC,RICHARDSON,,2026-12-08,issued=2026-12-08,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023610,appear,PILLPACK LLC,BOLINGBROOK,,2026-12-04,issued=2026-12-04,,,chain
+IL,pharm-il,2026-12-05,2026-12-12,054023662,appear,BLAZE PHARMACY,APACHE JUNCTION,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023664,appear,PERFECTION RX LLC,BOYNTON BEACH,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023665,appear,"CAREMETX PHARMACY, LLC",BROOKS,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023666,appear,PHARMNOURA INC,ORLAND PARK,,2026-12-08,issued=2026-12-08,,,other
+IL,pharm-il,2026-12-05,2026-12-12,054023680,appear,HEALTHWEALTH PHARMACY LLC,HOUSTON,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023682,appear,PHARMA GROUP SELECT LLC,COLUMBIA,,2026-12-04,issued=2026-12-04,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023687,appear,INDY INFUSION LLC,CARMEL,,2026-12-08,issued=2026-12-08,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023688,appear,"ADVANCECARE TEXAS, INC",DALLAS,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023690,appear,NEIGHBORHOOD LTC PHARMACY INC,ST LOUIS,,2026-12-04,issued=2026-12-04,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023712,appear,SEVEN BRIDGES SPECIALTY LLC,CANONSBURG,,2026-12-08,issued=2026-12-08,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023717,appear,IAH PLLC,STARKVILLE,,2026-12-10,issued=2026-12-10,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054016612,status_change,PALM BEACH PHARMACEUTICALS INC,PALM BEACH GARDENS,,2010-02-05,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054018477,status_change,MOHEGAN TRIBE OF INDIANS OF CONNECTICUT,UNCASVILLE,,2014-01-31,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054019497,status_change,NORTH AMERICAN CUSTOM LABORATORIES LLC,RICHARDSON,,2015-08-14,ACTIVE -> CHANGE OF OWNERSHIP,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054019989,name_change,IAH PLLC,STARKVILLE,,2016-09-22,STOCKMAN'S SUPPLY LLC -> IAH PLLC,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054021019,status_change,PERFECTION RX LLC,LAKE WORTH,,2019-03-13,NOT RENEWED -> CHANGE OF OWNERSHIP,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054021322,status_change,"SORTPAK RX, INC.",GLENDALE,,2019-07-26,INOPERATIVE -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054021512,status_change,ISLAND MANAGEMENT SERVICES,GROSSE ILE,,2020-04-15,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054021687,status_change,THERACOM LLC,BROOKS,,2020-09-18,ACTIVE -> CHANGE OF OWNERSHIP,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054022182,status_change,GENOA HEALTHCARE LLC,CHICAGO,,2022-10-20,ACTIVE -> CLOSED,,,chain
+IL,pharm-il,2026-12-05,2026-12-12,054022196,status_change,OPTUM INFUSION SERVICES 553 LLC,RALEIGH,,2022-03-31,ACTIVE -> CHANGE OF OWNERSHIP,,Y,chain
+IL,pharm-il,2026-12-05,2026-12-12,054022615,status_change,YOUR HEALTH RX LLC,POMPANO BEACH,,2023-11-02,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054022671,status_change,AMERICAN LIFE PHARMACY,GARDEN CITY,,2024-06-24,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054022774,status_change,PHARMA GROUP SELECT LLC,COLUMBIA,,2024-02-22,ACTIVE -> CHANGE OF OWNERSHIP,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023040,status_change,TRUSTEDMEDRX LLC,BOCA RATON,,2025-03-26,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023102,status_change,"FORMULATE RX PHARMACY, LLC",WINTER SPRINGS,,2025-03-04,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023244,status_change,SOLARARX LTD LLC,CHICAGO,,2026-04-24,ACTIVE -> CLOSED,,,other
+IL,pharm-il,2026-12-05,2026-12-12,054023256,status_change,FAIRVIEW PRODUCE PHARMACY LLC,CHANDLER,,2025-10-10,NOT RENEWED -> ACTIVE,,Y,other
+IL,pharm-il,2026-12-05,2026-12-12,054023472,status_change,IN CHS PHARMACY SERVICES LLC,INDIANAPOLIS,,2026-05-26,ACTIVE -> CLOSED,,Y,other
+WV,pharm-wv,2026-12-05,2026-12-12,MO0561617,disappear,"JHC Acquisition, LLC",Des Plaines,Active,,last_status=Active,MO0562433,Y,other
+WV,pharm-wv,2026-12-05,2026-12-12,MO0562427,appear,Spring Creek Pharmacy Inc.,Plano,,,,,Y,other
+WV,pharm-wv,2026-12-05,2026-12-12,MO0562430,appear,Neovance Specialty Pharmacy LLC,Memphis,,,,,Y,other
+WV,pharm-wv,2026-12-05,2026-12-12,MO0562433,appear,JHC Acquisition LLC,Des Plaines,,,,,Y,other
+WV,pharm-wv,2026-12-05,2026-12-12,MP0552599,appear,Genoa Healthcare LLC,Morgantown,,,,,,chain
+CO,pharm-co,2026-12-05,2026-12-12,1680000150,name_change,"ArtesRX Colorado, LLC",Lakewood,,2017-08-01,"Alpine Pharmacy -> ArtesRX Colorado, LLC",,,other
+CO,pharm-co,2026-12-05,2026-12-12,440000012,status_change,Walgreen Pharmacy #18340,FORT COLLINS,,1988-01-01,Active -> Active - With Conditions,,,chain
+CO,pharm-co,2026-12-05,2026-12-12,628,status_change,"CVS Pharmacy, Inc., dba CVS/pharmacy #17116",Lone Tree,,2005-09-20,Active - Restricted -> Active,,,chain
+CT,pharm-ct-in,2026-12-05,2026-12-12,PCY.0002398,disappear,PETRICONE'S  APOTHECARY,NEW HARTFORD,ACTIVE,2020-06-26,last_status=ACTIVE,,,other
+CT,pharm-ct-in,2026-12-05,2026-12-12,PCY.0002539,appear,MAIN PHARMACY CORP,MANCHESTER,,2026-12-10,issued=2026-12-10,,,other
+CT*,pharm-ct-out,2026-12-05,2026-12-12,PCN.0003125,name_change,HYVACS LLC DBA CENTERPOINTRX,OMAHA,,2016-08-18,HY-VEE PHARMACY SOLUTIONS -> HYVACS LLC DBA CENTERPOINTRX,,Y,other
+DE,pharm-de,2026-12-05,2026-12-12,A9-0013408,appear,Costco Pharmacy #1840,SEATTLE,,2026-12-04,issued=2026-12-04,,Y,chain
+RI,pharm-ri,2026-12-05,2026-12-12,PHN12243,disappear,FRESENIUS MEDICAL CARE NORTH AMERICA,KNOXVILLE,Active,2022-02-25,last_status=Active,,Y,other
+RI,pharm-ri,2026-12-05,2026-12-12,PHN12868,disappear,EXPERIENCECARE PHARMACY LLC,TOMBALL,Active,2026-04-03,last_status=Active,,Y,other
+RI,pharm-ri,2026-12-05,2026-12-12,PHN12981,appear,GENOA HEALTHCARE LLC,LEXINGTON,,2026-12-04,issued=2026-12-04,,Y,chain
+RI,pharm-ri,2026-12-05,2026-12-12,PHN12982,appear,MILLENNIUM SPECIALTY PHARMACY,WINTER PARK,,2026-12-04,issued=2026-12-04,,Y,other
+DC,pharm-dc,2026-10-10,2026-12-12,RX1000423,disappear,CVS/PHRMACY #2787,Washington,,,last_status=,,,chain
+DC,pharm-dc,2026-10-10,2026-12-12,RX1700119,disappear,RAMDASS PHARMACY,Washington,,,last_status=,,,other
+DC,pharm-dc,2026-10-10,2026-12-12,RX260000154,appear,RODMAN'S DISCOUNT DRUGS,Washington,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36810,appear,Regions Hospital,SAINT PAUL,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36811,appear,WALGREEN CO.,SACRAMENTO,,,,,,chain
+FL,pharm-fl,2026-12-05,2026-12-12,PH36812,appear,TARPON SPRINGS HOSPITAL FOUNDATION INC,NEW PORT RICHEY,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36813,appear,LIVONRX LLC,DAVIE,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36814,appear,PING ON HOLDINGS LLC,WESTMINSTER,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36815,appear,"RX CARE OF TAMPA, LLC",NEW PORT RICHEY,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36816,appear,"SUNRISE COMMUNITY, INC.",VALRICO,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36817,appear,NEXTGEN PHARMACY LLC,JACKSONVILLE,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH36818,appear,"Harmony Infusion Pharmacy, LLC",HOUSTON,,,,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH23304,name_change,Los Palacios Medical Supplies Pharmacy Inc.,HIALEAH,,,Los Palacios Medical Supplies & Pharmacy -> Los Palacios Medical Supplies Pharmacy Inc.,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH27104,status_change,RX-MART PHARMACY LLC,SAINT AUGUSTINE,,,Closed -> Clear,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH28899,status_change,"STOCKMAN'S SUPPLY, LLC",STARKVILLE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH29072,status_change,GULF SHORE RX  LLC,NAPLES,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH30914,status_change,"OUTPATIENT SERVICES PROVIDER, LLC",JACKSONVILLE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-05,2026-12-12,PH35902,status_change,WESTMINISTER SENIOR CARE PHARMACY. LLC,FORT MYERS,,,Clear -> Vol Relinquish,,,other

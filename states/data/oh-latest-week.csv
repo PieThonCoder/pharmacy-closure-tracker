@@ -1,9 +1,8 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-OH,pharm-oh,2026-11-28,2026-12-05,022029350,disappear,"MDCS, MEDICATION & DISEASE CONSULTING SERVICES",MIDDLEFIELD,Active,2010-03-08,last_status=Active,,,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001119,disappear,NI9 Health Group,Tomball,Active,2026-08-20,last_status=Active,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001064,relist,Evoluciona Pharma,Stafford,,2026-04-27,issued=2026-04-27 predates the earlier snapshot by >90d (renewal re-listing),,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001165,appear,SP Care LLC,St George,,2026-12-01,issued=2026-12-01,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001167,appear,Ridge EZ Pharmacy Inc,Brooklyn,,2026-12-03,issued=2026-12-03,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242001168,appear,Life Tree Pharmacy Services Inc,Collegeville,,2026-12-03,issued=2026-12-03,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0240000001,name_change,FuzeRx Hayward Inc.,Hayward,,2018-05-10,POSTMEDS -> FuzeRx Hayward Inc.,,Y,other
-OH,pharm-oh,2026-11-28,2026-12-05,0242000261,name_change,FuzeRx Pharmacy LLC,Denver,,2021-02-03,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,022475100,disappear,ISLAND COMPOUNDING PHARMACY,GROSSE ILE,Active,2015-02-17,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0232000678,appear,University Hospitals Cleveland Medical Center,MENTOR,,2026-12-09,issued=2026-12-09,,,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242001169,appear,IPharma LLc,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242001170,appear,Houston Rx,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,022696700,name_change,"HYVACS, LLC",OMAHA,,2017-03-07,"HY-VEE PHARMACY SOLUTIONS -> HYVACS, LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242000639,name_change,FuzeRx Pharmacy LLC,Austin,,2024-07-10,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-12,0242000990,name_change,FuzeRx Pharmacy LLC,Lewisville,,2025-09-30,Alto Pharmacy LLC -> FuzeRx Pharmacy LLC,,Y,other

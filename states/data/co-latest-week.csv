@@ -1,2 +1,4 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-CO,pharm-co,2026-11-28,2026-12-05,1680000341,appear,Palace Drug East llc,Canon City,,2026-12-02,issued=2026-12-02,,,other
+CO,pharm-co,2026-12-05,2026-12-12,1680000150,name_change,"ArtesRX Colorado, LLC",Lakewood,,2017-08-01,"Alpine Pharmacy -> ArtesRX Colorado, LLC",,,other
+CO,pharm-co,2026-12-05,2026-12-12,440000012,status_change,Walgreen Pharmacy #18340,FORT COLLINS,,1988-01-01,Active -> Active - With Conditions,,,chain
+CO,pharm-co,2026-12-05,2026-12-12,628,status_change,"CVS Pharmacy, Inc., dba CVS/pharmacy #17116",Lone Tree,,2005-09-20,Active - Restricted -> Active,,,chain

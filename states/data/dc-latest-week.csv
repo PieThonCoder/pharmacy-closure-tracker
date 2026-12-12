@@ -1,1 +1,4 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
+DC,pharm-dc,2026-10-10,2026-12-12,RX1000423,disappear,CVS/PHRMACY #2787,Washington,,,last_status=,,,chain
+DC,pharm-dc,2026-10-10,2026-12-12,RX1700119,disappear,RAMDASS PHARMACY,Washington,,,last_status=,,,other
+DC,pharm-dc,2026-10-10,2026-12-12,RX260000154,appear,RODMAN'S DISCOUNT DRUGS,Washington,,,,,,other
