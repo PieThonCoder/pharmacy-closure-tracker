@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-13T03:08:58+00:00",
+ "generated_utc": "2026-12-14T02:38:15+00:00",
  "window": {
   "from": "2026-10-10",
-  "to": "2026-12-13",
-  "requested_from": "2026-12-06",
+  "to": "2026-12-14",
+  "requested_from": "2026-12-07",
   "note": "from = earliest snapshot actually compared (weekly boards' latest file on or before the requested start)"
  },
  "recording_since": "2026-08-08",
@@ -15,7 +15,7 @@
   "disappear": 11,
   "disappear_active": 2,
   "disappear_active_nonres": 2,
-  "status_change": 27,
+  "status_change": 28,
   "name_change": 6,
   "relist": 0,
   "relicense": 4,
@@ -28,7 +28,7 @@
   "TX": {
    "appear": 11,
    "disappear": 5,
-   "status_change": 3,
+   "status_change": 4,
    "name_change": 2,
    "relist": 0,
    "disappear_active": 1,
@@ -39,7 +39,7 @@
    "disappear_active_other": 1,
    "appear_instate_chain": 0,
    "appear_instate_other": 10,
-   "total": 21
+   "total": 22
   },
   "IL": {
    "appear": 14,
@@ -238,7 +238,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-06",
-   "to": "2026-12-13",
+   "to": "2026-12-14",
    "nppes": "Active in NPPES",
    "npi": "1104086941",
    "relicense_of": "36387"
@@ -252,7 +252,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-06",
-   "to": "2026-12-13",
+   "to": "2026-12-14",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36386"
@@ -266,7 +266,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-06",
-   "to": "2026-12-13",
+   "to": "2026-12-14",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36388"
@@ -280,7 +280,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-06",
-   "to": "2026-12-13",
+   "to": "2026-12-14",
    "nppes": "Active in NPPES",
    "npi": "1376186643",
    "relicense_of": ""
