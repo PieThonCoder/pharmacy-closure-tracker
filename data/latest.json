@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T08:53:16+00:00",
+ "generated_utc": "2026-12-15T14:24:53+00:00",
  "window": {
   "from": "2026-10-10",
   "to": "2026-12-15",
@@ -15,7 +15,7 @@
   "disappear": 8,
   "disappear_active": 2,
   "disappear_active_nonres": 2,
-  "status_change": 27,
+  "status_change": 28,
   "name_change": 6,
   "relist": 0,
   "relicense": 1,
@@ -28,7 +28,7 @@
   "TX": {
    "appear": 7,
    "disappear": 2,
-   "status_change": 3,
+   "status_change": 4,
    "name_change": 2,
    "relist": 0,
    "disappear_active": 1,
@@ -39,7 +39,7 @@
    "disappear_active_other": 1,
    "appear_instate_chain": 0,
    "appear_instate_other": 6,
-   "total": 14
+   "total": 15
   },
   "IL": {
    "appear": 14,
