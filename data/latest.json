@@ -1,45 +1,45 @@
 {
- "generated_utc": "2026-12-15T14:24:53+00:00",
+ "generated_utc": "2026-12-17T00:47:41+00:00",
  "window": {
   "from": "2026-10-10",
-  "to": "2026-12-15",
-  "requested_from": "2026-12-08",
+  "to": "2026-12-17",
+  "requested_from": "2026-12-10",
   "note": "from = earliest snapshot actually compared (weekly boards' latest file on or before the requested start)"
  },
  "recording_since": "2026-08-08",
  "jurisdictions": 16,
  "boards_with_new_roster_in_window": 10,
  "totals": {
-  "appear": 39,
-  "appear_instate": 20,
-  "disappear": 8,
-  "disappear_active": 2,
+  "appear": 36,
+  "appear_instate": 17,
+  "disappear": 6,
+  "disappear_active": 1,
   "disappear_active_nonres": 2,
   "status_change": 28,
-  "name_change": 6,
+  "name_change": 5,
   "relist": 0,
   "relicense": 1,
   "disappear_active_chain": 0,
-  "disappear_active_other": 2,
+  "disappear_active_other": 1,
   "appear_instate_chain": 3,
-  "appear_instate_other": 17
+  "appear_instate_other": 14
  },
  "by_state": {
   "TX": {
-   "appear": 7,
-   "disappear": 2,
+   "appear": 4,
+   "disappear": 0,
    "status_change": 4,
-   "name_change": 2,
+   "name_change": 1,
    "relist": 0,
-   "disappear_active": 1,
+   "disappear_active": 0,
    "disappear_active_nonres": 0,
    "relicense": 0,
-   "appear_instate": 6,
+   "appear_instate": 3,
    "disappear_active_chain": 0,
-   "disappear_active_other": 1,
+   "disappear_active_other": 0,
    "appear_instate_chain": 0,
-   "appear_instate_other": 6,
-   "total": 15
+   "appear_instate_other": 3,
+   "total": 9
   },
   "IL": {
    "appear": 14,
@@ -227,20 +227,6 @@
    "to": "2026-12-12",
    "nppes": "No confident match",
    "npi": "",
-   "relicense_of": ""
-  },
-  {
-   "st": "TX",
-   "name": "VALLEY VIEW PHARMACY",
-   "city": "FARMERS BRANCH",
-   "key": "33084",
-   "state": "TX",
-   "nonresident": false,
-   "last_status": "Active",
-   "from": "2026-12-08",
-   "to": "2026-12-15",
-   "nppes": "Active in NPPES",
-   "npi": "1376186643",
    "relicense_of": ""
   },
   {
