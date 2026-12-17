@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T00:47:41+00:00",
+ "generated_utc": "2026-12-17T17:20:01+00:00",
  "window": {
   "from": "2026-10-10",
   "to": "2026-12-17",
@@ -10,36 +10,36 @@
  "jurisdictions": 16,
  "boards_with_new_roster_in_window": 10,
  "totals": {
-  "appear": 36,
-  "appear_instate": 17,
-  "disappear": 6,
+  "appear": 37,
+  "appear_instate": 18,
+  "disappear": 7,
   "disappear_active": 1,
   "disappear_active_nonres": 2,
   "status_change": 28,
-  "name_change": 5,
+  "name_change": 7,
   "relist": 0,
-  "relicense": 1,
+  "relicense": 2,
   "disappear_active_chain": 0,
   "disappear_active_other": 1,
   "appear_instate_chain": 3,
-  "appear_instate_other": 14
+  "appear_instate_other": 15
  },
  "by_state": {
   "TX": {
-   "appear": 4,
-   "disappear": 0,
+   "appear": 5,
+   "disappear": 1,
    "status_change": 4,
-   "name_change": 1,
+   "name_change": 3,
    "relist": 0,
    "disappear_active": 0,
    "disappear_active_nonres": 0,
-   "relicense": 0,
-   "appear_instate": 3,
+   "relicense": 1,
+   "appear_instate": 4,
    "disappear_active_chain": 0,
    "disappear_active_other": 0,
    "appear_instate_chain": 0,
-   "appear_instate_other": 3,
-   "total": 9
+   "appear_instate_other": 4,
+   "total": 13
   },
   "IL": {
    "appear": 14,
@@ -228,6 +228,20 @@
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": ""
+  },
+  {
+   "st": "TX",
+   "name": "UROLOGY SAN ANTONIO PHARMACY",
+   "city": "SAN ANTONIO",
+   "key": "30155",
+   "state": "TX",
+   "nonresident": false,
+   "last_status": "Active",
+   "from": "2026-12-10",
+   "to": "2026-12-17",
+   "nppes": "No confident match",
+   "npi": "",
+   "relicense_of": "36397"
   },
   {
    "st": "WV",
