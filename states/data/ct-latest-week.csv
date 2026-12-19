@@ -1,4 +1,1 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-CT,pharm-ct-in,2026-12-05,2026-12-12,PCY.0002398,disappear,PETRICONE'S  APOTHECARY,NEW HARTFORD,ACTIVE,2020-06-26,last_status=ACTIVE,,,other
-CT,pharm-ct-in,2026-12-05,2026-12-12,PCY.0002539,appear,MAIN PHARMACY CORP,MANCHESTER,,2026-12-10,issued=2026-12-10,,,other
-CT*,pharm-ct-out,2026-12-05,2026-12-12,PCN.0003125,name_change,HYVACS LLC DBA CENTERPOINTRX,OMAHA,,2016-08-18,HY-VEE PHARMACY SOLUTIONS -> HYVACS LLC DBA CENTERPOINTRX,,Y,other

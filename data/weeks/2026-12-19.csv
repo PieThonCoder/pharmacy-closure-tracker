@@ -1,0 +1,95 @@
+state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,30155,disappear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,Active,2015-08-24,last_status=Active,36397,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,34696,disappear,SAGINAW CITY PHARMACY,SAGINAW,Active,2023-05-02,last_status=Active,36400,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36397,appear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,,2026-12-16,issued=2026-12-16,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36398,appear,NEW EDGE COMPOUNDING PHARMACY,AUSTIN,,2026-12-17,issued=2026-12-17,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36399,appear,PHUONG ANH PHARMACY,HOUSTON,,2026-12-17,issued=2026-12-17,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36400,appear,SAGINAW CITY PHARMACY,SAGINAW,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36401,appear,CRAFTMEDS,PLANO,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36402,appear,UNIVERSITY HEALTH RETAMA HOSPITAL,SELMA,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,21408,name_change,MARKET STREET PHARMACY #553,LUBBOCK,,2001-12-14,MARKET STREET PHARMACY #2553 -> MARKET STREET PHARMACY #553,,,chain
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,26071,name_change,UNITED PHARMACY #0520,GRAHAM,,2008-06-10,UNITED PHARMACY #0620 -> UNITED PHARMACY #0520,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,27744,status_change,"STARR PLUS PHARMACY, LLC",LAKE JACKSON,,2011-11-09,Active -> Revocation,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,28313,name_change,REMEDY SPECIALTY PHARMACY,PEARLAND,,2012-11-01,HILL COUNTRY PHARMACY -> REMEDY SPECIALTY PHARMACY,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,34655,status_change,PERFECTRX HOUSTON,HOUSTON,,2023-03-31,Active -> Revocation,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,35302,status_change,PHLEX RX LLC,KATY,,2024-03-27,Active -> Revocation,,,other
+TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36348,name_change,UNITY PHARMACY,HOUSTON,,2026-11-09,CORNER DRUG -> UNITY PHARMACY,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,022256000,disappear,"HEALTHLAND PHARMACY, LLC",COLUMBUS,Active,2012-12-04,last_status=Active,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,022475100,disappear,ISLAND COMPOUNDING PHARMACY,GROSSE ILE,Active,2015-02-17,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0240000251,disappear,"Fresenius USA Manufacturing, Inc.",Knoxville,Active,2021-05-07,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000678,appear,University Hospitals Cleveland Medical Center,MENTOR,,2026-12-09,issued=2026-12-09,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000679,appear,"NEOVATIONS PHARMACY SERVICES, LLC",Rootstown,,2026-12-14,issued=2026-12-14,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000680,appear,"Gibsonburg Care Center, LLC",Gibsonburg,,2026-12-17,issued=2026-12-17,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001169,appear,IPharma LLc,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001170,appear,Houston Rx,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001171,appear,Max Pharmacy Inc.,East Elmhurst,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001172,appear,Live Well Drugstore LLC,Green Cove Springs,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001173,appear,"HEALTHSMART PHARMACY OF CLAYTON, LLC",Clayton,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001174,appear,Elite Compounds LLC,Conroe,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001175,appear,"Medzdirect, INC",North Miami,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001176,appear,"Rising Sun Wellness, LLC",Nashville,,2026-12-17,issued=2026-12-17,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001177,appear,"Galleria Medical Pharmacy, LLC",Metairie,,2026-12-17,issued=2026-12-17,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,022696700,name_change,"HYVACS, LLC",OMAHA,,2017-03-07,"HY-VEE PHARMACY SOLUTIONS -> HYVACS, LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000057,name_change,"The Pharm Establishment, Inc.",Findlay,,2019-01-14,"Great Scott, LLC -> The Pharm Establishment, Inc.",,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242000639,name_change,FuzeRx Pharmacy LLC,Austin,,2024-07-10,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242000990,name_change,FuzeRx Pharmacy LLC,Lewisville,,2025-09-30,Alto Pharmacy LLC -> FuzeRx Pharmacy LLC,,Y,other
+IL,pharm-il,2026-12-12,2026-12-19,054023544,appear,CAREPOINT HEALTHCARE LLC,SCHAUMBURG,,2026-12-11,issued=2026-12-11,,,other
+IL,pharm-il,2026-12-12,2026-12-19,054023650,appear,ELITE PHARMACY INC,LOMBARD,,2026-12-11,issued=2026-12-11,,,other
+IL,pharm-il,2026-12-12,2026-12-19,054023681,appear,ADVENTIST GLENOAKS HOSPITAL,HINSDALE,,2026-12-11,issued=2026-12-11,,,other
+IL,pharm-il,2026-12-12,2026-12-19,054018043,status_change,CAREPOINT HEALTHCARE LLC,SCHAUMBURG,,2012-09-25,ACTIVE -> CHANGE OF OWNERSHIP,,,other
+IL,pharm-il,2026-12-12,2026-12-19,054021926,status_change,EXPERIENCECARE PHARMACY LLC,TOMBALL,,2021-05-11,ACTIVE -> CLOSED,,Y,other
+IL,pharm-il,2026-12-12,2026-12-19,054022094,status_change,MEDISUITE LLC,CARY,,2021-11-08,NOT RENEWED -> ACTIVE,,Y,other
+WV,pharm-wv,2026-12-12,2026-12-19,MO0561640,disappear,Adelaide Apothecary LLC,Lexington,Active,,last_status=Active,,Y,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553926,appear,"Youth Services System, Inc.",Wheeling,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553927,appear,St. John's Home for Children,Wheeling,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553928,appear,SHEI Wellness LLC,Hurricane,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,MO0562437,appear,Adelaide Apothecary LLC,Lexington,,,,,Y,other
+CO,pharm-co,2026-12-12,2026-12-19,1680000342,appear,UCHealth Highlands Ranch Outpatient Pharmacy,Highlands Ranch,,2026-12-16,issued=2026-12-16,,,other
+CO,pharm-co,2026-12-12,2026-12-19,1280000012,status_change,Wheatridge Drug Store LLC DBA Wheatridge Professional Pharmacy,WHEAT RIDGE,,1988-01-01,Active -> Expired,,,other
+CO,pharm-co,2026-12-12,2026-12-19,418,status_change,Advanced Pharmacy Services,Sterling,,2026-12-15,Cancelled -> Active,,,other
+CO,pharm-co,2026-12-12,2026-12-19,418,name_change,Advanced Pharmacy Services,Sterling,,2026-12-15,PharMerica -> Advanced Pharmacy Services,,,other
+CO,pharm-co,2026-12-12,2026-12-19,440000012,status_change,Walgreen Pharmacy #18340,FORT COLLINS,,1988-01-01,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-12,2026-12-19,530000055,status_change,Safeway Pharmacy #897,Grand Junction,,2001-02-06,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-12,2026-12-19,675,status_change,Walgreen Pharmacy # 09783,Sterling,,2007-01-09,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-12,2026-12-19,695,status_change,Walgreen Pharmacy # 10116,Denver,,2007-07-10,Active -> Active - With Conditions,,,chain
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013383,appear,J M Smith Corporation dba Smith Drug Company,PARAGOULD,,2026-12-09,issued=2026-12-09,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013384,appear,"FSI, Inc.",LAVERGNE,,2026-12-11,issued=2026-12-11,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013385,appear,"Bravado Pharmaceuticals, LLC",MIDDLETOWN,,2026-12-15,issued=2026-12-15,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013409,appear,"Roman Health Pharmacy, LLC",TORRANCE,,2026-12-09,issued=2026-12-09,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013410,appear,HeliosRx LLC,TEMPE,,2026-12-10,issued=2026-12-10,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013411,appear,HERBERTRX,BRENTWOOD,,2026-12-14,issued=2026-12-14,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013412,appear,"Strategic Pharmaceutical Solutions, Inc.",MCDONOUGH,,2026-12-14,issued=2026-12-14,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013413,appear,Harmony Infusion Pharmacy,HOUSTON,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013414,appear,C-MED Pharmacy & Healthcare services LLC,TOMBALL,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013415,appear,"Clarks Specialty Pharmacy, LLC",SPRING HILL,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013416,appear,Premium Compounding Pharmacy,DECATUR,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013417,appear,"ASPN Pharmacies 2, LLC dba Tandem Pump Rx",FLORHAM PARK,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013418,appear,"ASPN Pharmacies 3, LLC",FLORHAM PARK,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0012667,name_change,John Jay Pharmacy LLC,CHESTERFIELD,,2021-05-21,Script Partner Pharmacy LLC -> John Jay Pharmacy LLC,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0012678,status_change,Roman Health Pharmacy LLC,ENGLEWOOD,,2021-06-08,Expired -> Closed,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013105,status_change,"ASPN Pharmacies 2, LLC dba Tandem Pump Rx",TREVOSE,,2024-12-03,Active -> Closed,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013239,status_change,"ASPN Pharmacies 3, LLC",SCOTTSDALE,,2025-10-25,Active -> Closed,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN12119,disappear,ADELAIDE APOTHECARY,LEXINGTON,Active,2021-06-18,last_status=Active,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN12983,appear,ADELAIDE APOTHECARY LLC,LEXINGTON,,2026-12-11,issued=2026-12-11,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN12984,appear,LIBERTY PHARMACY,AUSTIN,,2026-12-11,issued=2026-12-11,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN12985,appear,MTZ MEDS LLC DBA MTZ COMPOUNDING RX,MIAMI,,2026-12-15,issued=2026-12-15,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN11142,name_change,CENTERPOINTRX,OMAHA,,2016-08-30,HY-VEE PHARMACY SOLUTIONS -> CENTERPOINTRX,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN11657,name_change,WEST EGG PHARMACY VIRGINIA,FAIRFAX,,2019-04-08,TRU MEDS RX -> WEST EGG PHARMACY VIRGINIA,,Y,other
+RI,pharm-ri,2026-12-12,2026-12-19,PHN12071,name_change,FUZERX DENVER,DENVER,,2021-02-09,ALTO PHARMACY -> FUZERX DENVER,,Y,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36819,appear,BSH HEALTH INC,NEW SMYRNA BEACH,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36820,appear,MALDONADO PHARMACY LLC,SANFORD,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36821,appear,"TAMPA GENERAL HOSPITAL DESOTO, LLC",ARCADIA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36822,appear,"Publix Super Markets, Inc.",MIDDLETON,,,,,,chain
+FL,pharm-fl,2026-12-12,2026-12-19,PH36823,appear,"NATIONAL MENTOR HEATHCARE, LLC",LANTANA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36824,appear,1Elevan Bio Pharmaceuticals,FISHERS,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36825,appear,"SEVEN BRIDGES SPECIALTY, LLC",CANONSBURG,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36826,appear,"Coram Healthcare/Carolina Home Therapeutics, LLC",COLUMBIA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36827,appear,Parashakti Inc,OKEECHOBEE,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36828,appear,"HCA Healthcare, Inc.",RIVERVIEW,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36829,appear,"Wal-Mart Stores East, LP",ST AUGUSTINE,,,,,,chain
+FL,pharm-fl,2026-12-12,2026-12-19,PH36830,appear,"SHANDS JACKSONVILLE MEDICAL CENTER, INC",JACKSONVILLE,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH27610,status_change,GREENWOOD HEALTHCARE LLC,LAKE MARY,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH27746,status_change,DESOTO COUNTY HOSPITL DISTRICT,ARCADIA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH33997,status_change,Rx Ave Health LLC,TAMPA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36104,status_change,SPECIALTY CARE PHARMACY,TAMPA,,,Clear -> Closed,,,other

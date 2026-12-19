@@ -1,2 +1,18 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-DE,pharm-de,2026-12-05,2026-12-12,A9-0013408,appear,Costco Pharmacy #1840,SEATTLE,,2026-12-04,issued=2026-12-04,,Y,chain
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013383,appear,J M Smith Corporation dba Smith Drug Company,PARAGOULD,,2026-12-09,issued=2026-12-09,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013384,appear,"FSI, Inc.",LAVERGNE,,2026-12-11,issued=2026-12-11,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A4-0013385,appear,"Bravado Pharmaceuticals, LLC",MIDDLETOWN,,2026-12-15,issued=2026-12-15,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013409,appear,"Roman Health Pharmacy, LLC",TORRANCE,,2026-12-09,issued=2026-12-09,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013410,appear,HeliosRx LLC,TEMPE,,2026-12-10,issued=2026-12-10,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013411,appear,HERBERTRX,BRENTWOOD,,2026-12-14,issued=2026-12-14,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013412,appear,"Strategic Pharmaceutical Solutions, Inc.",MCDONOUGH,,2026-12-14,issued=2026-12-14,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013413,appear,Harmony Infusion Pharmacy,HOUSTON,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013414,appear,C-MED Pharmacy & Healthcare services LLC,TOMBALL,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013415,appear,"Clarks Specialty Pharmacy, LLC",SPRING HILL,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013416,appear,Premium Compounding Pharmacy,DECATUR,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013417,appear,"ASPN Pharmacies 2, LLC dba Tandem Pump Rx",FLORHAM PARK,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013418,appear,"ASPN Pharmacies 3, LLC",FLORHAM PARK,,2026-12-17,issued=2026-12-17,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0012667,name_change,John Jay Pharmacy LLC,CHESTERFIELD,,2021-05-21,Script Partner Pharmacy LLC -> John Jay Pharmacy LLC,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0012678,status_change,Roman Health Pharmacy LLC,ENGLEWOOD,,2021-06-08,Expired -> Closed,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013105,status_change,"ASPN Pharmacies 2, LLC dba Tandem Pump Rx",TREVOSE,,2024-12-03,Active -> Closed,,Y,other
+DE,pharm-de,2026-12-12,2026-12-19,A9-0013239,status_change,"ASPN Pharmacies 3, LLC",SCOTTSDALE,,2025-10-25,Active -> Closed,,Y,other

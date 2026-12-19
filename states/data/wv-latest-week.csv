@@ -1,6 +1,6 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-WV,pharm-wv,2026-12-05,2026-12-12,MO0561617,disappear,"JHC Acquisition, LLC",Des Plaines,Active,,last_status=Active,MO0562433,Y,other
-WV,pharm-wv,2026-12-05,2026-12-12,MO0562427,appear,Spring Creek Pharmacy Inc.,Plano,,,,,Y,other
-WV,pharm-wv,2026-12-05,2026-12-12,MO0562430,appear,Neovance Specialty Pharmacy LLC,Memphis,,,,,Y,other
-WV,pharm-wv,2026-12-05,2026-12-12,MO0562433,appear,JHC Acquisition LLC,Des Plaines,,,,,Y,other
-WV,pharm-wv,2026-12-05,2026-12-12,MP0552599,appear,Genoa Healthcare LLC,Morgantown,,,,,,chain
+WV,pharm-wv,2026-12-12,2026-12-19,MO0561640,disappear,Adelaide Apothecary LLC,Lexington,Active,,last_status=Active,,Y,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553926,appear,"Youth Services System, Inc.",Wheeling,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553927,appear,St. John's Home for Children,Wheeling,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,EP0553928,appear,SHEI Wellness LLC,Hurricane,,,,,,other
+WV,pharm-wv,2026-12-12,2026-12-19,MO0562437,appear,Adelaide Apothecary LLC,Lexington,,,,,Y,other

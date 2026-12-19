@@ -1,16 +1,17 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-FL,pharm-fl,2026-12-05,2026-12-12,PH36810,appear,Regions Hospital,SAINT PAUL,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36811,appear,WALGREEN CO.,SACRAMENTO,,,,,,chain
-FL,pharm-fl,2026-12-05,2026-12-12,PH36812,appear,TARPON SPRINGS HOSPITAL FOUNDATION INC,NEW PORT RICHEY,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36813,appear,LIVONRX LLC,DAVIE,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36814,appear,PING ON HOLDINGS LLC,WESTMINSTER,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36815,appear,"RX CARE OF TAMPA, LLC",NEW PORT RICHEY,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36816,appear,"SUNRISE COMMUNITY, INC.",VALRICO,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36817,appear,NEXTGEN PHARMACY LLC,JACKSONVILLE,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH36818,appear,"Harmony Infusion Pharmacy, LLC",HOUSTON,,,,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH23304,name_change,Los Palacios Medical Supplies Pharmacy Inc.,HIALEAH,,,Los Palacios Medical Supplies & Pharmacy -> Los Palacios Medical Supplies Pharmacy Inc.,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH27104,status_change,RX-MART PHARMACY LLC,SAINT AUGUSTINE,,,Closed -> Clear,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH28899,status_change,"STOCKMAN'S SUPPLY, LLC",STARKVILLE,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH29072,status_change,GULF SHORE RX  LLC,NAPLES,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH30914,status_change,"OUTPATIENT SERVICES PROVIDER, LLC",JACKSONVILLE,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-05,2026-12-12,PH35902,status_change,WESTMINISTER SENIOR CARE PHARMACY. LLC,FORT MYERS,,,Clear -> Vol Relinquish,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36819,appear,BSH HEALTH INC,NEW SMYRNA BEACH,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36820,appear,MALDONADO PHARMACY LLC,SANFORD,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36821,appear,"TAMPA GENERAL HOSPITAL DESOTO, LLC",ARCADIA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36822,appear,"Publix Super Markets, Inc.",MIDDLETON,,,,,,chain
+FL,pharm-fl,2026-12-12,2026-12-19,PH36823,appear,"NATIONAL MENTOR HEATHCARE, LLC",LANTANA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36824,appear,1Elevan Bio Pharmaceuticals,FISHERS,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36825,appear,"SEVEN BRIDGES SPECIALTY, LLC",CANONSBURG,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36826,appear,"Coram Healthcare/Carolina Home Therapeutics, LLC",COLUMBIA,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36827,appear,Parashakti Inc,OKEECHOBEE,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36828,appear,"HCA Healthcare, Inc.",RIVERVIEW,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36829,appear,"Wal-Mart Stores East, LP",ST AUGUSTINE,,,,,,chain
+FL,pharm-fl,2026-12-12,2026-12-19,PH36830,appear,"SHANDS JACKSONVILLE MEDICAL CENTER, INC",JACKSONVILLE,,,,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH27610,status_change,GREENWOOD HEALTHCARE LLC,LAKE MARY,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH27746,status_change,DESOTO COUNTY HOSPITL DISTRICT,ARCADIA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH33997,status_change,Rx Ave Health LLC,TAMPA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-12,2026-12-19,PH36104,status_change,SPECIALTY CARE PHARMACY,TAMPA,,,Clear -> Closed,,,other

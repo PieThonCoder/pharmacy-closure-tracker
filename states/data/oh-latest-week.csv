@@ -1,1 +1,20 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
+OH,pharm-oh,2026-12-05,2026-12-19,022256000,disappear,"HEALTHLAND PHARMACY, LLC",COLUMBUS,Active,2012-12-04,last_status=Active,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,022475100,disappear,ISLAND COMPOUNDING PHARMACY,GROSSE ILE,Active,2015-02-17,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0240000251,disappear,"Fresenius USA Manufacturing, Inc.",Knoxville,Active,2021-05-07,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000678,appear,University Hospitals Cleveland Medical Center,MENTOR,,2026-12-09,issued=2026-12-09,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000679,appear,"NEOVATIONS PHARMACY SERVICES, LLC",Rootstown,,2026-12-14,issued=2026-12-14,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000680,appear,"Gibsonburg Care Center, LLC",Gibsonburg,,2026-12-17,issued=2026-12-17,,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001169,appear,IPharma LLc,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001170,appear,Houston Rx,Houston,,2026-12-08,issued=2026-12-08,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001171,appear,Max Pharmacy Inc.,East Elmhurst,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001172,appear,Live Well Drugstore LLC,Green Cove Springs,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001173,appear,"HEALTHSMART PHARMACY OF CLAYTON, LLC",Clayton,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001174,appear,Elite Compounds LLC,Conroe,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001175,appear,"Medzdirect, INC",North Miami,,2026-12-15,issued=2026-12-15,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001176,appear,"Rising Sun Wellness, LLC",Nashville,,2026-12-17,issued=2026-12-17,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242001177,appear,"Galleria Medical Pharmacy, LLC",Metairie,,2026-12-17,issued=2026-12-17,,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,022696700,name_change,"HYVACS, LLC",OMAHA,,2017-03-07,"HY-VEE PHARMACY SOLUTIONS -> HYVACS, LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0232000057,name_change,"The Pharm Establishment, Inc.",Findlay,,2019-01-14,"Great Scott, LLC -> The Pharm Establishment, Inc.",,,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242000639,name_change,FuzeRx Pharmacy LLC,Austin,,2024-07-10,"Alto Pharmacy, LLC -> FuzeRx Pharmacy LLC",,Y,other
+OH,pharm-oh,2026-12-05,2026-12-19,0242000990,name_change,FuzeRx Pharmacy LLC,Lewisville,,2025-09-30,Alto Pharmacy LLC -> FuzeRx Pharmacy LLC,,Y,other
