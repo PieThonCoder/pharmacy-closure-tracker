@@ -1,20 +1,18 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,30155,disappear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,Active,2015-08-24,last_status=Active,36397,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,34696,disappear,SAGINAW CITY PHARMACY,SAGINAW,Active,2023-05-02,last_status=Active,36400,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36397,appear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,,2026-12-16,issued=2026-12-16,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36398,appear,NEW EDGE COMPOUNDING PHARMACY,AUSTIN,,2026-12-17,issued=2026-12-17,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36399,appear,PHUONG ANH PHARMACY,HOUSTON,,2026-12-17,issued=2026-12-17,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36400,appear,SAGINAW CITY PHARMACY,SAGINAW,,2026-12-18,issued=2026-12-18,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36401,appear,CRAFTMEDS,PLANO,,2026-12-18,issued=2026-12-18,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36402,appear,UNIVERSITY HEALTH RETAMA HOSPITAL,SELMA,,2026-12-18,issued=2026-12-18,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,21408,name_change,MARKET STREET PHARMACY #553,LUBBOCK,,2001-12-14,MARKET STREET PHARMACY #2553 -> MARKET STREET PHARMACY #553,,,chain
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Delinquent -> Active,,Y,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,26071,name_change,UNITED PHARMACY #0520,GRAHAM,,2008-06-10,UNITED PHARMACY #0620 -> UNITED PHARMACY #0520,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,27744,status_change,"STARR PLUS PHARMACY, LLC",LAKE JACKSON,,2011-11-09,Active -> Revocation,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,28313,name_change,REMEDY SPECIALTY PHARMACY,PEARLAND,,2012-11-01,HILL COUNTRY PHARMACY -> REMEDY SPECIALTY PHARMACY,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,34655,status_change,PERFECTRX HOUSTON,HOUSTON,,2023-03-31,Active -> Revocation,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,35302,status_change,PHLEX RX LLC,KATY,,2024-03-27,Active -> Revocation,,,other
-TX,tx-pharmacy-sites,2026-12-12,2026-12-19,36348,name_change,UNITY PHARMACY,HOUSTON,,2026-11-09,CORNER DRUG -> UNITY PHARMACY,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,30155,disappear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,Active,2015-08-24,last_status=Active,36397,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,34696,disappear,SAGINAW CITY PHARMACY,SAGINAW,Active,2023-05-02,last_status=Active,36400,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36397,appear,UROLOGY SAN ANTONIO PHARMACY,SAN ANTONIO,,2026-12-16,issued=2026-12-16,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36398,appear,NEW EDGE COMPOUNDING PHARMACY,AUSTIN,,2026-12-17,issued=2026-12-17,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36399,appear,PHUONG ANH PHARMACY,HOUSTON,,2026-12-17,issued=2026-12-17,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36400,appear,SAGINAW CITY PHARMACY,SAGINAW,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36401,appear,CRAFTMEDS,PLANO,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36402,appear,UNIVERSITY HEALTH RETAMA HOSPITAL,SELMA,,2026-12-18,issued=2026-12-18,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,21408,name_change,MARKET STREET PHARMACY #553,LUBBOCK,,2001-12-14,MARKET STREET PHARMACY #2553 -> MARKET STREET PHARMACY #553,,,chain
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,25308,status_change,COLLEGE PHARMACY,COLORADO SPRINGS,,2006-11-03,Delinquent -> Active,,Y,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,26071,name_change,UNITED PHARMACY #0520,GRAHAM,,2008-06-10,UNITED PHARMACY #0620 -> UNITED PHARMACY #0520,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,27744,status_change,"STARR PLUS PHARMACY, LLC",LAKE JACKSON,,2011-11-09,Active -> Revocation,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,28313,name_change,REMEDY SPECIALTY PHARMACY,PEARLAND,,2012-11-01,HILL COUNTRY PHARMACY -> REMEDY SPECIALTY PHARMACY,,,other
+TX,tx-pharmacy-sites,2026-12-13,2026-12-19,36348,name_change,UNITY PHARMACY,HOUSTON,,2026-11-09,CORNER DRUG -> UNITY PHARMACY,,,other
 OH,pharm-oh,2026-12-05,2026-12-19,022256000,disappear,"HEALTHLAND PHARMACY, LLC",COLUMBUS,Active,2012-12-04,last_status=Active,,,other
 OH,pharm-oh,2026-12-05,2026-12-19,022475100,disappear,ISLAND COMPOUNDING PHARMACY,GROSSE ILE,Active,2015-02-17,last_status=Active,,Y,other
 OH,pharm-oh,2026-12-05,2026-12-19,0240000251,disappear,"Fresenius USA Manufacturing, Inc.",Knoxville,Active,2021-05-07,last_status=Active,,Y,other
