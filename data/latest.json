@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T01:02:20+00:00",
+ "generated_utc": "2026-12-22T18:10:19+00:00",
  "window": {
   "from": "2026-12-05",
   "to": "2026-12-22",
@@ -220,7 +220,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-15",
-   "to": "2026-12-21",
+   "to": "2026-12-22",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36400"
@@ -234,7 +234,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-15",
-   "to": "2026-12-21",
+   "to": "2026-12-22",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36397"
