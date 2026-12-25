@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-24T17:56:10+00:00",
+ "generated_utc": "2026-12-25T17:57:13+00:00",
  "window": {
   "from": "2026-12-05",
-  "to": "2026-12-24",
-  "requested_from": "2026-12-17",
+  "to": "2026-12-25",
+  "requested_from": "2026-12-18",
   "note": "from = earliest snapshot actually compared (weekly boards' latest file on or before the requested start)"
  },
  "recording_since": "2026-08-08",
  "jurisdictions": 16,
  "boards_with_new_roster_in_window": 8,
  "totals": {
-  "appear": 64,
-  "appear_instate": 34,
+  "appear": 62,
+  "appear_instate": 32,
   "disappear": 10,
   "disappear_active": 2,
   "disappear_active_nonres": 4,
@@ -22,11 +22,11 @@
   "disappear_active_chain": 0,
   "disappear_active_other": 2,
   "appear_instate_chain": 2,
-  "appear_instate_other": 32
+  "appear_instate_other": 30
  },
  "by_state": {
   "TX": {
-   "appear": 16,
+   "appear": 14,
    "disappear": 5,
    "status_change": 1,
    "name_change": 2,
@@ -34,12 +34,12 @@
    "disappear_active": 1,
    "disappear_active_nonres": 0,
    "relicense": 4,
-   "appear_instate": 12,
+   "appear_instate": 10,
    "disappear_active_chain": 0,
    "disappear_active_other": 1,
    "appear_instate_chain": 0,
-   "appear_instate_other": 12,
-   "total": 24
+   "appear_instate_other": 10,
+   "total": 22
   },
   "OH": {
    "appear": 12,
@@ -219,8 +219,8 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
+   "from": "2026-12-18",
+   "to": "2026-12-25",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36406"
@@ -233,8 +233,8 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
+   "from": "2026-12-18",
+   "to": "2026-12-25",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36405"
@@ -247,8 +247,8 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
+   "from": "2026-12-18",
+   "to": "2026-12-25",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": ""
@@ -261,8 +261,8 @@
    "state": "TX",
    "nonresident": false,
    "last_status": "Active",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
+   "from": "2026-12-18",
+   "to": "2026-12-25",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36400"
@@ -275,8 +275,8 @@
    "state": "KY",
    "nonresident": true,
    "last_status": "Active",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
+   "from": "2026-12-18",
+   "to": "2026-12-25",
    "nppes": "Active in NPPES",
    "npi": "1992044705",
    "relicense_of": "36408"
