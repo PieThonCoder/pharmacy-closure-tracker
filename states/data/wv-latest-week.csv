@@ -1,6 +1,3 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-WV,pharm-wv,2026-12-12,2026-12-19,MO0561640,disappear,Adelaide Apothecary LLC,Lexington,Active,,last_status=Active,,Y,other
-WV,pharm-wv,2026-12-12,2026-12-19,EP0553926,appear,"Youth Services System, Inc.",Wheeling,,,,,,other
-WV,pharm-wv,2026-12-12,2026-12-19,EP0553927,appear,St. John's Home for Children,Wheeling,,,,,,other
-WV,pharm-wv,2026-12-12,2026-12-19,EP0553928,appear,SHEI Wellness LLC,Hurricane,,,,,,other
-WV,pharm-wv,2026-12-12,2026-12-19,MO0562437,appear,Adelaide Apothecary LLC,Lexington,,,,,Y,other
+WV,pharm-wv,2026-12-19,2026-12-26,MO0561020,disappear,"Walgreens Mail Service, LLC",Tempe,Active,,last_status=Active,MO0562438,Y,chain
+WV,pharm-wv,2026-12-19,2026-12-26,MO0562438,appear,"Walgreens Mail Service, LLC",Tempe,,,,,Y,chain

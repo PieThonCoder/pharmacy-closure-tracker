@@ -1,17 +1,7 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-FL,pharm-fl,2026-12-12,2026-12-19,PH36819,appear,BSH HEALTH INC,NEW SMYRNA BEACH,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36820,appear,MALDONADO PHARMACY LLC,SANFORD,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36821,appear,"TAMPA GENERAL HOSPITAL DESOTO, LLC",ARCADIA,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36822,appear,"Publix Super Markets, Inc.",MIDDLETON,,,,,,chain
-FL,pharm-fl,2026-12-12,2026-12-19,PH36823,appear,"NATIONAL MENTOR HEATHCARE, LLC",LANTANA,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36824,appear,1Elevan Bio Pharmaceuticals,FISHERS,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36825,appear,"SEVEN BRIDGES SPECIALTY, LLC",CANONSBURG,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36826,appear,"Coram Healthcare/Carolina Home Therapeutics, LLC",COLUMBIA,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36827,appear,Parashakti Inc,OKEECHOBEE,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36828,appear,"HCA Healthcare, Inc.",RIVERVIEW,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36829,appear,"Wal-Mart Stores East, LP",ST AUGUSTINE,,,,,,chain
-FL,pharm-fl,2026-12-12,2026-12-19,PH36830,appear,"SHANDS JACKSONVILLE MEDICAL CENTER, INC",JACKSONVILLE,,,,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH27610,status_change,GREENWOOD HEALTHCARE LLC,LAKE MARY,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH27746,status_change,DESOTO COUNTY HOSPITL DISTRICT,ARCADIA,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH33997,status_change,Rx Ave Health LLC,TAMPA,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-12,2026-12-19,PH36104,status_change,SPECIALTY CARE PHARMACY,TAMPA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH36831,appear,"HAVEN DETOX OPERATING SUBSIDARY, LLC",WEST PALM BEACH,,,,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH36832,appear,"The Villages Tri-County Medical Center, Inc",OXFORD,,,,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH36833,appear,"DEKKER PHARMACY HOLDINGS, LLC",NAPLES,,,,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH36834,appear,TELE-PHARMACY SERVICES INC,LAUDERHILL,,,,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH21581,status_change,CREATIVE SCRIPTS LLC,NAPLES,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-19,2026-12-26,PH28978,status_change,"THE HAVEN DETOX, LLC",WEST PALM BEACH,,,Clear -> Closed,,,other

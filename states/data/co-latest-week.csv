@@ -1,9 +1,12 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-CO,pharm-co,2026-12-12,2026-12-19,1680000342,appear,UCHealth Highlands Ranch Outpatient Pharmacy,Highlands Ranch,,2026-12-16,issued=2026-12-16,,,other
-CO,pharm-co,2026-12-12,2026-12-19,1280000012,status_change,Wheatridge Drug Store LLC DBA Wheatridge Professional Pharmacy,WHEAT RIDGE,,1988-01-01,Active -> Expired,,,other
-CO,pharm-co,2026-12-12,2026-12-19,418,status_change,Advanced Pharmacy Services,Sterling,,2026-12-15,Cancelled -> Active,,,other
-CO,pharm-co,2026-12-12,2026-12-19,418,name_change,Advanced Pharmacy Services,Sterling,,2026-12-15,PharMerica -> Advanced Pharmacy Services,,,other
-CO,pharm-co,2026-12-12,2026-12-19,440000012,status_change,Walgreen Pharmacy #18340,FORT COLLINS,,1988-01-01,Active - With Conditions -> Active,,,chain
-CO,pharm-co,2026-12-12,2026-12-19,530000055,status_change,Safeway Pharmacy #897,Grand Junction,,2001-02-06,Active - With Conditions -> Active,,,chain
-CO,pharm-co,2026-12-12,2026-12-19,675,status_change,Walgreen Pharmacy # 09783,Sterling,,2007-01-09,Active - With Conditions -> Active,,,chain
-CO,pharm-co,2026-12-12,2026-12-19,695,status_change,Walgreen Pharmacy # 10116,Denver,,2007-07-10,Active -> Active - With Conditions,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,1680000343,appear,"Legacy Lyfe Pharmacies-Basalt, LLC",Basalt,,2026-12-18,issued=2026-12-18,,,other
+CO,pharm-co,2026-12-19,2026-12-26,1680000344,appear,Denver Health Southeast Medical Center,Denver,,2026-12-21,issued=2026-12-21,,,other
+CO,pharm-co,2026-12-19,2026-12-26,1040000062,status_change,Walgreen Pharmacy #4721,Pueblo,,1998-09-30,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,110000016,status_change,King Soopers Pharmacy #81,BRIGHTON,,2000-03-31,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,206,status_change,Advanced Pharmacy Services,Denver,,2022-02-09,Active -> Expired,,,other
+CO,pharm-co,2026-12-19,2026-12-26,211,status_change,Advanced Pharmacy Services,Englewood,,2022-04-07,Active -> Expired,,,other
+CO,pharm-co,2026-12-19,2026-12-26,293,status_change,Advanced Pharmacy Services,Castle Rock,,2023-10-04,Active -> Expired,,,other
+CO,pharm-co,2026-12-19,2026-12-26,419,status_change,PharMerica Drug Systems LLC,Castle Rock,,2026-12-18,Expired -> Active,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,419,name_change,PharMerica Drug Systems LLC,Castle Rock,,2026-12-18,Walgreen Pharmacy #4667 -> PharMerica Drug Systems LLC,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,560000025,status_change,Walgreen Pharmacy # 09244,Greeley,,1988-01-01,Active - With Conditions -> Active,,,chain
+CO,pharm-co,2026-12-19,2026-12-26,810000024,status_change,Walgreen Pharmacy #07006,Superior,,2002-11-05,Active - With Conditions -> Active,,,chain
