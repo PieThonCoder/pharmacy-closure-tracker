@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T02:07:49+00:00",
+ "generated_utc": "2026-12-29T23:57:55+00:00",
  "window": {
   "from": "2026-12-19",
   "to": "2026-12-29",
@@ -10,13 +10,13 @@
  "jurisdictions": 16,
  "boards_with_new_roster_in_window": 8,
  "totals": {
-  "appear": 29,
+  "appear": 31,
   "appear_instate": 17,
   "disappear": 5,
   "disappear_active": 1,
   "disappear_active_nonres": 0,
-  "status_change": 15,
-  "name_change": 4,
+  "status_change": 21,
+  "name_change": 5,
   "relist": 0,
   "relicense": 4,
   "disappear_active_chain": 0,
@@ -26,10 +26,10 @@
  },
  "by_state": {
   "TX": {
-   "appear": 11,
+   "appear": 13,
    "disappear": 4,
-   "status_change": 1,
-   "name_change": 0,
+   "status_change": 7,
+   "name_change": 1,
    "relist": 0,
    "disappear_active": 1,
    "disappear_active_nonres": 0,
@@ -39,7 +39,7 @@
    "disappear_active_other": 1,
    "appear_instate_chain": 0,
    "appear_instate_other": 7,
-   "total": 16
+   "total": 25
   },
   "OH": {
    "appear": 3,
@@ -164,7 +164,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-22",
-   "to": "2026-12-25",
+   "to": "2026-12-29",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36406"
@@ -178,7 +178,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-22",
-   "to": "2026-12-25",
+   "to": "2026-12-29",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": "36405"
@@ -192,7 +192,7 @@
    "nonresident": false,
    "last_status": "Active",
    "from": "2026-12-22",
-   "to": "2026-12-25",
+   "to": "2026-12-29",
    "nppes": "No confident match",
    "npi": "",
    "relicense_of": ""
@@ -206,7 +206,7 @@
    "nonresident": true,
    "last_status": "Active",
    "from": "2026-12-22",
-   "to": "2026-12-25",
+   "to": "2026-12-29",
    "nppes": "Active in NPPES",
    "npi": "1992044705",
    "relicense_of": "36408"
