@@ -1,29 +1,19 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,29348,disappear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL MANSFIELD,MANSFIELD,Active,2014-07-09,last_status=Active,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,29465,disappear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL COLLEYVILLE,COLLEYVILLE,Active,2014-08-21,last_status=Active,36405,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,31637,disappear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL - GRAND PRAIRIE,GRAND PRAIRIE,Active,2017-09-28,last_status=Active,36406,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,33574,disappear,THERACOM,BROOKS,Active,2020-12-22,last_status=Active,36408,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36403,appear,BRENHAM SURGERY CENTER,BRENHAM,,2026-12-22,issued=2026-12-22,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36404,appear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL MANSFIELD,MANSFIELD,,2026-12-22,issued=2026-12-22,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36405,appear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL COLLYVILLE,COLLEYVILLE,,2026-12-22,issued=2026-12-22,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36406,appear,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL GRAND PRAIRIE,GRAND PRAIRIE,,2026-12-22,issued=2026-12-22,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36407,appear,VITL RX,ALLEN,,2026-12-22,issued=2026-12-22,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36408,appear,"CAREMETX PHARMACY, LLC",BROOKS,,2026-12-22,issued=2026-12-22,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36409,appear,FAMILY FIRST ER,TOMBALL,,2026-12-23,issued=2026-12-23,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36410,appear,FAMILY FARE PHARMACY #115,WYOMING,,2026-12-23,issued=2026-12-23,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36411,appear,THE SPINE AND JOINT SURGICAL CENTER LLC,SAN ANTONIO,,2026-12-23,issued=2026-12-23,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36412,appear,THE PHARMACY HUB 2 LLC,DAVIE,,2026-12-23,issued=2026-12-23,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36413,appear,BLUE SWAN PHARMACY - TEMPE,TEMPE,,2026-12-23,issued=2026-12-23,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36414,appear,JOSHUA BROWN FAMILY PHARMACY,NASHVILLE,,2026-12-28,issued=2026-12-28,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36415,appear,WALGREENS HUB SOLUTIONS #21609,PITTSBURGH,,2026-12-28,issued=2026-12-28,,Y,chain
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,32258,status_change,PHARMASCRIPT INC,CHICAGO,,2018-09-18,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,34434,status_change,AVACARE INC,GREENSBORO,,2022-09-08,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,34459,status_change,BEEMANS REDLANDS PHARMACY,RIVERSIDE,,2022-09-29,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,35479,status_change,KJRX PHARMACY,ROSENBERG,,2024-09-05,Delinquent -> Expired Pharm,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,35480,status_change,PHARMA 3,KATY,,2024-09-09,Delinquent -> Expired Pharm,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,35514,status_change,SANAVATE HOSPITAL,HOUSTON,,2024-10-22,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-22,2026-12-29,36057,name_change,FARMACIA CENTRAL RX #9606,LA PORTE,,2026-02-09,FARMACIA DEL AHORRO SPENCER SAN JACINTO -> FARMACIA CENTRAL RX #9606,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36409,appear,FAMILY FIRST ER,TOMBALL,,2026-12-23,issued=2026-12-23,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36410,appear,FAMILY FARE PHARMACY #115,WYOMING,,2026-12-23,issued=2026-12-23,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36411,appear,THE SPINE AND JOINT SURGICAL CENTER LLC,SAN ANTONIO,,2026-12-23,issued=2026-12-23,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36412,appear,THE PHARMACY HUB 2 LLC,DAVIE,,2026-12-23,issued=2026-12-23,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36413,appear,BLUE SWAN PHARMACY - TEMPE,TEMPE,,2026-12-23,issued=2026-12-23,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36414,appear,JOSHUA BROWN FAMILY PHARMACY,NASHVILLE,,2026-12-28,issued=2026-12-28,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36415,appear,WALGREENS HUB SOLUTIONS #21609,PITTSBURGH,,2026-12-28,issued=2026-12-28,,Y,chain
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,32258,status_change,PHARMASCRIPT INC,CHICAGO,,2018-09-18,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,34434,status_change,AVACARE INC,GREENSBORO,,2022-09-08,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,34459,status_change,BEEMANS REDLANDS PHARMACY,RIVERSIDE,,2022-09-29,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,35479,status_change,KJRX PHARMACY,ROSENBERG,,2024-09-05,Delinquent -> Expired Pharm,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,35480,status_change,PHARMA 3,KATY,,2024-09-09,Delinquent -> Expired Pharm,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,35514,status_change,SANAVATE HOSPITAL,HOUSTON,,2024-10-22,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,35532,status_change,CASA EL BUEN SAMARITANO,MISSOURI CITY,,2024-11-13,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-23,2026-12-29,36057,name_change,FARMACIA CENTRAL RX #9606,LA PORTE,,2026-02-09,FARMACIA DEL AHORRO SPENCER SAN JACINTO -> FARMACIA CENTRAL RX #9606,,,other
 OH,pharm-oh,2026-12-19,2026-12-26,0232000681,appear,AndHealth LLC,Columbus,,2026-12-22,issued=2026-12-22,,,other
 OH,pharm-oh,2026-12-19,2026-12-26,0232000682,appear,CDV Infusion Care LLC,Powell,,2026-12-22,issued=2026-12-22,,,other
 OH,pharm-oh,2026-12-19,2026-12-26,0242001178,appear,Nuvexa Scientific LLC,Orlando,,2026-12-21,issued=2026-12-21,,Y,other
