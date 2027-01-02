@@ -1,1 +1,89 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-100505,disappear,Mountains Community Hospital Pharmacy,Lake Arrowhead,Active,2014-06-18,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-100914,disappear,Omnicare Of Northern California,Lodi,Active,2016-08-05,last_status=Active,PHY-61748,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-100920,disappear,Omnicare Of Southern California,Canoga Park,Active,2016-08-10,last_status=Active,LSC-102151,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-100935,disappear,Omnicare Of Cerritos,Cerritos,Active,2016-08-05,last_status=Active,LSC-102147,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-100937,disappear,Omnicare Of Hayward,Hayward,Active,2016-08-05,last_status=Active,LSC-102149,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-101320,disappear,Mercy Southwest Hospital,Bakersfield,Active,2019-02-01,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-101823,disappear,Stanford Health Care - Redwood City (pav D),Redwood City,Active,2024-09-23,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-101905,disappear,Mercy Southwest Hospital,Bakersfield,Active,2025-04-26,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2150,disappear,Omnicare Of Northern Illinois,Des Plaines,Active,2019-10-04,last_status=Active,NRP-3303,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2186,disappear,Esi Mail Pharmacy Service Inc Dba Express Scripts,Albuquerque,Delinquent,2018-12-20,last_status=Delinquent,,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2707,disappear,Adelaide Apothecary Llc,Lexington,Active,2023-02-09,last_status=Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2905,disappear,Praxis Rx Pharmacy,Tampa,Delinquent,2023-11-09,last_status=Delinquent,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3149,disappear,Walgreens Mail Service #03397,Tempe,Active,2025-08-28,last_status=Active,NRP-3322,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-40374,disappear,Costco Pharmacy #132,Vallejo,Active,1994-07-20,last_status=Active,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-49945,disappear,Austin's Pharmacy,Blythe,Delinquent,2009-12-10,last_status=Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-52055,disappear,Irvine Pharmacy,Irvine,Active,2014-10-01,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54226,disappear,Omnicare Of Cerritos,Cerritos,Active,2016-08-05,last_status=Active,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54230,disappear,Omnicare Of Northern California,Lodi,Active,2016-08-05,last_status=Active,PHY-61748,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54231,disappear,Omnicare Of Southern California,Canoga Park,Active,2016-08-10,last_status=Active,LSC-102151,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54233,disappear,Omnicare Of Hayward,Hayward,Active,2016-08-05,last_status=Active,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54235,disappear,Omnicare Of Santa Rosa,Santa Rosa,Active,2016-08-05,last_status=Active,PHY-61745,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-55435,disappear,Rxnovo Llc,Newark,Active,2017-04-11,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-57608,disappear,Circle A Pharmacy,Van Nuys,Active,2020-12-14,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-57731,disappear,Innova Pharmacy II,Sacramento,Active,2020-03-30,last_status=Active,PHY-61655,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-57935,disappear,Innova Pharmacy IV,North Highlands,Active,2020-10-07,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-58818,disappear,Cedars-Sinai Tower Hematology Oncology Pharmacy,Beverly Hills,Active,2024-11-21,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-58933,disappear,Stanford Health Care - Redwood City (pav D),Redwood City,Active,2024-09-23,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-59425,disappear,Med Rx Pharmacy,North Hollywood,Active,2025-01-15,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-59451,disappear,Regions Mission Viejo Pharmacy,Mission Viejo,Active,2024-04-08,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-60580,disappear,Avrx Pharmacy,Lancaster,Active,2025-03-18,last_status=Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-102123,appear,Adventist Health Sierra Vista,San Luis Obispo,,2026-12-17,issued=2026-12-17,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-102147,appear,Omnicare Of Cerritos,Cerritos,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-102149,appear,Omnicare Of Hayward,Hayward,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-102150,appear,Omnicare Of Northern California,Lodi,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,LSC-102151,appear,Omnicare Of Southern California,Canoga Park,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3145,appear,Hillstone Pharmacy,Knoxville,,2026-12-07,issued=2026-12-07,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3168,appear,Prevent Rx 3 Llc Dba Advancecare Ft Lauderdale,Wilton Manors,,2026-12-28,issued=2026-12-28,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3185,appear,Praxis Rx Pharmacy,Tampa,,2026-12-04,issued=2026-12-04,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3238,appear,Esi Mail Pharmacy Service Inc Dba Express Scripts,Albuquerque,,2026-12-01,issued=2026-12-01,,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3297,appear,Adelaide Apothecary Llc,Lexington,,2026-12-04,issued=2026-12-04,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3303,appear,Omnicare Of Northern Illinois,Des Plaines,,2026-12-10,issued=2026-12-10,,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3318,appear,Summit Health Pharmacy Llc,Brookhaven,,2026-12-22,issued=2026-12-22,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3322,appear,Walgreens Mail Service #03397,Tempe,,2026-12-17,issued=2026-12-17,,Y,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-60553,appear,Community Medical Centers Lodi East Pharmacy,Lodi,,2026-12-29,issued=2026-12-29,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-60768,appear,Vital Care Of Glendale Ca,Glendale,,2026-12-01,issued=2026-12-01,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61411,appear,Carewell Pharmacy,El Monte,,2026-12-01,issued=2026-12-01,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61567,appear,Oc Care Pharmacy,Santa Ana,,2026-12-21,issued=2026-12-21,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61571,appear,El Cajon Express Pharmacy,El Cajon,,2026-12-14,issued=2026-12-14,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61579,appear,Lifecare Rx Pharmacy,Pacoima,,2026-12-01,issued=2026-12-01,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61597,appear,Medpoint Pharmacy,Northridge,,2026-12-01,issued=2026-12-01,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61655,appear,Elica Health Centers,Sacramento,,2026-11-30,issued=2026-11-30,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61656,appear,Elica Health Centers,N Highlands,,2026-11-30,issued=2026-11-30,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61661,appear,Irvine Pharmacy,Irvine,,2026-12-21,issued=2026-12-21,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61683,appear,Nuevo Pharmacy,San Jacinto,,2026-12-21,issued=2026-12-21,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61720,appear,Brighton Pharmacy,Burbank,,2026-12-29,issued=2026-12-29,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61727,appear,Rxnovo Llc,Newark,,2026-12-14,issued=2026-12-14,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61741,appear,Olympus Pharmacy Inc,Toluca Lake,,2026-12-11,issued=2026-12-11,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61745,appear,Omnicare Of Santa Rosa,Santa Rosa,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61746,appear,Omnicare Of Cerritos,Cerritos,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61747,appear,Omnicare Of Hayward,Hayward,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61748,appear,Omnicare Of Northern California,Lodi,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61749,appear,Omnicare Of Southern California,Canoga Park,,2026-12-10,issued=2026-12-10,,,chain
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61753,appear,Burbank Rx Pharmacy,Burbank,,2026-12-22,issued=2026-12-22,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61773,appear,Circle A Pharmacy,Canoga Park,,2026-12-23,issued=2026-12-23,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61802,appear,Sutter Sacramento Outpatient Pharmacy,Sacramento,,2026-12-14,issued=2026-12-14,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-1984,status_change,Schrafts 2.0 Llc,Cedar Knolls,,2017-12-13,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2001,status_change,Capstone Compounding Pharmacy,Wyomissing,,2018-01-09,Active -> Delinquent,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2175,status_change,Transcript Pharmacy,Flowood,,2018-12-12,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2219,status_change,Millers Of Wyckoff Inc,Wyckoff,,2019-11-01,Active -> Delinquent,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2229,status_change,North Shore Pharmacy & Health Emporium,Kilauea,,2019-12-16,Active -> Delinquent,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2632,name_change,Encore Specialty Pharmacy,Fort Worth,,2022-04-27,Encore Pharmacy #1 -> Encore Specialty Pharmacy,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-2906,status_change,Gogomeds West,Scottsdale,,2024-12-13,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3125,name_change,Fuzerx Austin,Austin,,2025-05-20,Alto Specialty Pharmacy -> Fuzerx Austin,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3186,status_change,Angel Pharmacy,Hudson,,2026-01-05,Active -> Delinquent,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3212,status_change,Beaker Pharmacy,Mckinney,,2025-12-19,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-3261,name_change,Dragonfly Health Rx Inc,Memphis,,2026-07-17,"Dragonfly Health Rx, Inc -> Dragonfly Health Rx Inc",,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-614,status_change,University Pharmacy,Salt Lake City,,2004-12-10,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,NRP-926,status_change,Animal Rx Pharmacy,Edwardsville,,2008-12-30,Delinquent -> Active,,Y,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-46250,status_change,Apothecary Pharmacy,Los Angeles,,2003-01-27,Active -> Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-54664,status_change,Laguna Pharmacy Inc,Elk Grove,,2017-01-03,Active -> Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-56992,status_change,Rogers Pharmacy,Ventura,,2018-12-27,Delinquent -> Active,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-59231,status_change,West Coast Rx Pharmacy Santa Barbara,Goleta,,2024-01-29,Active -> Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-59349,status_change,Ah Pharmacy,Valley Village,,2024-01-09,Active -> Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-60696,name_change,Fuzerx Los Angeles,Los Angeles,,2025-05-20,Alto Pharmacy -> Fuzerx Los Angeles,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-60699,name_change,Fuzerx San Jose,San Jose,,2025-05-20,Alto Pharmacy -> Fuzerx San Jose,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61414,name_change,Fuzerx San Francisco,San Francisco,,2026-01-09,Alto Pharmacy -> Fuzerx San Francisco,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61419,status_change,Dashrx,Burbank,,2026-01-22,Active -> Delinquent,,,other
+CA,pharm-ca,2026-12-05,2027-01-02,PHY-61651,name_change,Aom Infusion,Riverside,,2026-09-15,One Care Infusion Pharmacy -> Aom Infusion,,,other

@@ -1,7 +1,17 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-FL,pharm-fl,2026-12-19,2026-12-26,PH36831,appear,"HAVEN DETOX OPERATING SUBSIDARY, LLC",WEST PALM BEACH,,,,,,other
-FL,pharm-fl,2026-12-19,2026-12-26,PH36832,appear,"The Villages Tri-County Medical Center, Inc",OXFORD,,,,,,other
-FL,pharm-fl,2026-12-19,2026-12-26,PH36833,appear,"DEKKER PHARMACY HOLDINGS, LLC",NAPLES,,,,,,other
-FL,pharm-fl,2026-12-19,2026-12-26,PH36834,appear,TELE-PHARMACY SERVICES INC,LAUDERHILL,,,,,,other
-FL,pharm-fl,2026-12-19,2026-12-26,PH21581,status_change,CREATIVE SCRIPTS LLC,NAPLES,,,Clear -> Closed,,,other
-FL,pharm-fl,2026-12-19,2026-12-26,PH28978,status_change,"THE HAVEN DETOX, LLC",WEST PALM BEACH,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH36835,appear,Evergreen Pharmacy LLC,WEST ALLIS,,,,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH36836,appear,"InfuCare Rx, LLC",BOYNTON BEACH,,,,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH36837,appear,"ADVENTIST HEALTH SYSTEM/SUNBELT,INC.",WINTER GARDEN,,,,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH13881,status_change,DOCTORS SAME DAY SURGERY CENTER INC.,SARASOTA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH15100,status_change,"Publix Super Markets, Inc.",VERO BEACH,,,Clear -> Closed,,,chain
+FL,pharm-fl,2026-12-26,2027-01-02,PH24705,status_change,PEAK PHARMACY INC.,TAMPA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH28438,status_change,AMERI PHARM INC,LOUISVILLE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH30984,status_change,ExperienceCare Pharmacy LLC,TOMBALL,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH31663,status_change,DESOTO COUNTY HOSPITAL DISTRICT,ARCADIA,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH32342,status_change,ADVENTHEALTH POLK NORTH INC,WINTER GARDEN,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH33552,status_change,"SURGCENTER OF PINE RIDGE, LLC",BONITA SPRINGS,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH33973,status_change,"Q SPACE DETOX, LLC",HOMESTEAD,,,Clear -> Vol Relinquish,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH35271,status_change,3MD Tarpon Springs LLC,TARPON SPRINGS,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH35479,status_change,"MEMORIAL HEALTHCARE GROUP, INC",YULEE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH35734,status_change,Vici Health Sciences LLC,ELKRIDGE,,,Clear -> Closed,,,other
+FL,pharm-fl,2026-12-26,2027-01-02,PH36373,status_change,Boca RI LLC,LAKE WORTH,,,Clear -> Closed,,,other

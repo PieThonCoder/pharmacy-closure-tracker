@@ -1,2 +1,4 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-DE,pharm-de,2026-12-19,2026-12-26,A9-0013345,name_change,Caliber Pharmacy,PELHAM,,2026-06-25,"237 Cahaba Valley, LLC -> Caliber Pharmacy",,Y,other
+DE,pharm-de,2026-12-26,2027-01-02,A9-0013419,appear,Pharma Group Select LLC,COLUMBIA,,2026-12-28,issued=2026-12-28,,Y,other
+DE,pharm-de,2026-12-26,2027-01-02,A9-0013420,appear,South Station Pharmacy Inc,GREAT NECK PLAZA,,2026-12-28,issued=2026-12-28,,Y,other
+DE,pharm-de,2026-12-26,2027-01-02,A9-0013033,status_change,Pharma Group Select LLC,COLUMBIA,,2024-03-21,Active -> Closed,,Y,other

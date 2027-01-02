@@ -1,10 +1,10 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,36414,appear,JOSHUA BROWN FAMILY PHARMACY,NASHVILLE,,2026-12-28,issued=2026-12-28,,Y,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,36415,appear,WALGREENS HUB SOLUTIONS #21609,PITTSBURGH,,2026-12-28,issued=2026-12-28,,Y,chain
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,32258,status_change,PHARMASCRIPT INC,CHICAGO,,2018-09-18,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,34434,status_change,AVACARE INC,GREENSBORO,,2022-09-08,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,34459,status_change,BEEMANS REDLANDS PHARMACY,RIVERSIDE,,2022-09-29,Delinquent -> Expired Pharm,,Y,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,35479,status_change,KJRX PHARMACY,ROSENBERG,,2024-09-05,Delinquent -> Expired Pharm,,,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,35480,status_change,PHARMA 3,KATY,,2024-09-09,Delinquent -> Expired Pharm,,,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,35514,status_change,SANAVATE HOSPITAL,HOUSTON,,2024-10-22,Delinquent -> Active,,,other
-TX,tx-pharmacy-sites,2026-12-24,2026-12-29,36057,name_change,FARMACIA CENTRAL RX #9606,LA PORTE,,2026-02-09,FARMACIA DEL AHORRO SPENCER SAN JACINTO -> FARMACIA CENTRAL RX #9606,,,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,36414,appear,JOSHUA BROWN FAMILY PHARMACY,NASHVILLE,,2026-12-28,issued=2026-12-28,,Y,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,36415,appear,WALGREENS HUB SOLUTIONS #21609,PITTSBURGH,,2026-12-28,issued=2026-12-28,,Y,chain
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,32258,status_change,PHARMASCRIPT INC,CHICAGO,,2018-09-18,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,34434,status_change,AVACARE INC,GREENSBORO,,2022-09-08,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,34459,status_change,BEEMANS REDLANDS PHARMACY,RIVERSIDE,,2022-09-29,Delinquent -> Expired Pharm,,Y,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,35479,status_change,KJRX PHARMACY,ROSENBERG,,2024-09-05,Delinquent -> Expired Pharm,,,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,35480,status_change,PHARMA 3,KATY,,2024-09-09,Delinquent -> Expired Pharm,,,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,35514,status_change,SANAVATE HOSPITAL,HOUSTON,,2024-10-22,Delinquent -> Active,,,other
+TX,tx-pharmacy-sites,2026-12-25,2026-12-29,36057,name_change,FARMACIA CENTRAL RX #9606,LA PORTE,,2026-02-09,FARMACIA DEL AHORRO SPENCER SAN JACINTO -> FARMACIA CENTRAL RX #9606,,,other

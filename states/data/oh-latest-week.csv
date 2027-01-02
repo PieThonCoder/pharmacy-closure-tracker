@@ -1,6 +1,8 @@
 state,source,window_from,window_to,license,event,name,city,last_status,issued,detail,relicense_of,nonresident,chain
-OH,pharm-oh,2026-12-19,2026-12-26,0232000681,appear,AndHealth LLC,Columbus,,2026-12-22,issued=2026-12-22,,,other
-OH,pharm-oh,2026-12-19,2026-12-26,0232000682,appear,CDV Infusion Care LLC,Powell,,2026-12-22,issued=2026-12-22,,,other
-OH,pharm-oh,2026-12-19,2026-12-26,0242001178,appear,Nuvexa Scientific LLC,Orlando,,2026-12-21,issued=2026-12-21,,Y,other
-OH,pharm-oh,2026-12-19,2026-12-26,021701800,name_change,UPMC Ross Park Pharmacy,STEUBENVILLE,,2007-05-15,ROSS PARK PHARMACY - WEST -> UPMC Ross Park Pharmacy,,,other
-OH,pharm-oh,2026-12-19,2026-12-26,022169900,name_change,"HARNESS HEALTH PHARMACY - OHIO, LLC",DEFIANCE,,2011-12-07,"MERCY MEDICAL PARTNERS, NORTHERN REG, LLC -> HARNESS HEALTH PHARMACY - OHIO, LLC",,,other
+OH,pharm-oh,2026-12-26,2027-01-02,022155950,disappear,"Optum Infusion Services 550, LLC",WOBURN,Active,2011-08-22,last_status=Active,,Y,chain
+OH,pharm-oh,2026-12-26,2027-01-02,0232000274,disappear,University Hospitals Cleveland Medical Center,Mentor,Active,2021-09-16,last_status=Active,,,other
+OH,pharm-oh,2026-12-26,2027-01-02,0234000047,disappear,"NEOVATIONS PHARMACY SERVICES, LLC",Kent,Active,2026-06-25,last_status=Active,,,other
+OH,pharm-oh,2026-12-26,2027-01-02,0240000175,disappear,Pharmxpress Limited Liability Company,Tampa,Active,2020-04-30,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-26,2027-01-02,0242000471,disappear,"JJ Beans at Lenox, LLC",Nashville,Active,2023-11-16,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-26,2027-01-02,0242001074,disappear,Baton Rouge General Medical Center,Baton Rouge,Active,2026-06-03,last_status=Active,,Y,other
+OH,pharm-oh,2026-12-26,2027-01-02,022275200,name_change,"PHARMACEUTICAL CARE CONSULTANTS OF FL, INC.",DEERFIELD BEACH,,2013-04-04,"PHARMACEUTICAL CARE CONSULTANTS OF FL, INC. DBA -> PHARMACEUTICAL CARE CONSULTANTS OF FL, INC.",,Y,other
